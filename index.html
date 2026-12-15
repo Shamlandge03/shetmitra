@@ -170,6 +170,59 @@ nav{gap:10px}
 .card p{font-size:12px}
 .quick{grid-template-columns:1fr}
 }
+/* CARD LAYOUT FIX */
+
+.cards {
+  align-items: start;
+}
+
+.farmer-id-card {
+  margin: 0;
+  height: auto;
+  min-height: 0;
+}
+
+.farmer-id-card h3 {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+.farmer-id-card p {
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.farmer-btn {
+  display: inline-block;
+  background: #176b38;
+  color: #ffffff !important;
+  padding: 9px 13px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px !important;
+  font-weight: 700;
+}
+
+.farmer-btn:hover {
+  background: #104323;
+}
+
+@media(max-width:760px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .farmer-id-card h3 {
+    font-size: 15px;
+  }
+
+  .farmer-id-card p {
+    font-size: 12px;
+  }
+}
+  
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2955160922407836"
      crossorigin="anonymous"></script>
