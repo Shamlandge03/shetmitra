@@ -2,319 +2,654 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Farmer ID महाराष्ट्र 2026 | नोंदणी, फायदे व कागदपत्रे | Shetmitra</title>
+  <title>Farmer ID महाराष्ट्र 2026: नोंदणी, फायदे, कागदपत्रे व स्टेटस | Shetmitra</title>
 
-<meta name="description" content="महाराष्ट्र Farmer ID म्हणजे काय? AgriStack नोंदणी, आवश्यक कागदपत्रे, फायदे, ऑनलाइन अर्ज प्रक्रिया आणि स्टेटस तपासण्याची संपूर्ण मराठी माहिती.">
+  <meta name="description" content="महाराष्ट्र Farmer ID म्हणजे काय? AgriStack Farmer ID नोंदणी, आवश्यक कागदपत्रे, ऑनलाइन अर्ज प्रक्रिया, CSC नोंदणी, स्टेटस तपासणी आणि शेतकऱ्यांसाठी संपूर्ण मराठी माहिती.">
 
-<meta name="keywords" content="Farmer ID Maharashtra, AgriStack Farmer ID, शेतकरी ओळखपत्र, Farmer Registry Maharashtra, Farmer ID Registration">
+  <meta name="keywords" content="Farmer ID Maharashtra, Farmer ID Registration Maharashtra, AgriStack Farmer ID Marathi, फार्मर आयडी, शेतकरी ओळखपत्र, Farmer ID Status Check, MahaDBT Farmer ID">
 
-<link rel="canonical" href="https://shetmitra.in/farmer-id.html">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shetmitra.in/farmer-id.html">
 
-<style>
-*{box-sizing:border-box}
-body{
- margin:0;
- font-family:Arial,"Noto Sans Devanagari",sans-serif;
- background:#f5f9f5;
- color:#333;
- line-height:1.8;
-}
-header{
- background:#14532d;
- color:white;
- padding:18px 15px;
- text-align:center;
-}
-header h1{margin:0;font-size:25px}
-header p{margin:5px 0 0;font-size:14px}
-.container{
- max-width:900px;
- margin:auto;
- padding:16px;
-}
-.breadcrumb{
- font-size:13px;
- margin:8px 0 18px;
-}
-.breadcrumb a{color:#176b38}
-.intro,.content-card,.notice,.faq{
- background:white;
- border:1px solid #e1e9e1;
- border-radius:12px;
- padding:18px;
- margin-bottom:16px;
-}
-h2{
- color:#14532d;
- font-size:21px;
- border-left:4px solid #21834b;
- padding-left:10px;
- margin-top:0;
-}
-h3{color:#176b38;font-size:17px}
-p,li{font-size:15px}
-ul,ol{padding-left:22px}
-.notice{
- background:#fff9e9;
- border-left:5px solid #d69b27;
-}
-.notice h3{color:#865b0a}
-.btn{
- display:inline-block;
- background:#176b38;
- color:white;
- padding:10px 16px;
- border-radius:8px;
- text-decoration:none;
- font-weight:bold;
- margin:5px 4px 5px 0;
- font-size:14px;
-}
-.btn:hover{background:#104323}
-.info{
- background:#eff8f0;
- border-radius:9px;
- padding:12px;
- margin:10px 0;
-}
-footer{
- background:#14532d;
- color:white;
- text-align:center;
- padding:18px;
- margin-top:25px;
-}
-footer a{color:white}
-@media(max-width:600px){
- header h1{font-size:22px}
- .container{padding:12px}
- h2{font-size:19px}
- p,li{font-size:14px}
-}
-</style>
+  <meta property="og:title" content="Farmer ID महाराष्ट्र – संपूर्ण माहिती | Shetmitra">
+  <meta property="og:description" content="Farmer ID नोंदणी, फायदे, कागदपत्रे आणि स्टेटस तपासणीची संपूर्ण माहिती मराठीत.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://shetmitra.in/farmer-id.html">
+
+  <meta name="theme-color" content="#14532d">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, "Noto Sans Devanagari", sans-serif;
+      background: #f4f8f4;
+      color: #26332a;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+
+    a {
+      color: #176b37;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #14532d, #237b42);
+      color: white;
+      padding: 25px 15px;
+      text-align: center;
+    }
+
+    .brand {
+      font-size: 27px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: .3px;
+    }
+
+    .header p {
+      font-size: 14px;
+      margin-top: 5px;
+      color: #e5f5e9;
+    }
+
+    .nav {
+      background: #fff;
+      padding: 11px 10px;
+      text-align: center;
+      border-bottom: 1px solid #e1e9e2;
+    }
+
+    .nav a {
+      display: inline-block;
+      margin: 3px 9px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 900px;
+      margin: 22px auto;
+    }
+
+    .breadcrumb {
+      font-size: 13px;
+      margin-bottom: 15px;
+      color: #66756a;
+    }
+
+    .page-title {
+      background: linear-gradient(135deg, #14532d, #237b42);
+      color: #fff;
+      border-radius: 13px;
+      padding: 23px 18px;
+      margin-bottom: 18px;
+    }
+
+    .page-title h1 {
+      font-size: 25px;
+      line-height: 1.5;
+      margin-bottom: 7px;
+      color: #fff;
+    }
+
+    .page-title p {
+      color: #eaf7ed;
+      font-size: 14px;
+    }
+
+    .updated {
+      font-size: 12px;
+      color: #e5f5e9;
+      margin-top: 8px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 21px;
+      margin-bottom: 17px;
+      border-radius: 12px;
+      border: 1px solid #e3ebe4;
+      box-shadow: 0 3px 12px rgba(0,0,0,.035);
+    }
+
+    .card h2 {
+      color: #14532d;
+      font-size: 21px;
+      margin-bottom: 12px;
+      border-left: 4px solid #2c914d;
+      padding-left: 11px;
+      line-height: 1.5;
+    }
+
+    .card h3 {
+      font-size: 17px;
+      color: #216b39;
+      margin: 15px 0 7px;
+    }
+
+    .card p {
+      margin-bottom: 10px;
+    }
+
+    .card ul, .card ol {
+      padding-left: 23px;
+      margin: 8px 0 12px;
+    }
+
+    .card li {
+      margin-bottom: 7px;
+    }
+
+    .notice {
+      background: #fff8df;
+      border-left: 5px solid #e2b638;
+      padding: 15px;
+      border-radius: 8px;
+      margin: 15px 0;
+      color: #57491c;
+    }
+
+    .info {
+      background: #edf7ef;
+      border-left: 5px solid #2b914d;
+      padding: 14px;
+      border-radius: 8px;
+      margin: 13px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #176b37;
+      color: #fff;
+      padding: 11px 17px;
+      margin: 7px 5px 5px 0;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    .btn:hover {
+      background: #104c28;
+      color: white;
+      text-decoration: none;
+    }
+
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0 !important;
+    }
+
+    .steps li {
+      counter-increment: step;
+      position: relative;
+      padding: 5px 5px 10px 43px;
+      min-height: 42px;
+    }
+
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 3px;
+      background: #176b37;
+      color: #fff;
+      border-radius: 50%;
+      width: 29px;
+      height: 29px;
+      line-height: 29px;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .faq-item {
+      padding: 12px 0;
+      border-bottom: 1px solid #e5eae5;
+    }
+
+    .faq-item:last-child {
+      border-bottom: none;
+    }
+
+    .faq-item h3 {
+      margin-top: 0;
+    }
+
+    .footer {
+      background: #123e25;
+      color: #eaf5ec;
+      padding: 23px 15px;
+      text-align: center;
+      font-size: 13px;
+      margin-top: 30px;
+    }
+
+    .footer a {
+      color: #fff;
+    }
+
+    @media(max-width:600px) {
+      body {
+        font-size: 15px;
+      }
+
+      .brand {
+        font-size: 24px;
+      }
+
+      .page-title h1 {
+        font-size: 21px;
+      }
+
+      .card {
+        padding: 16px;
+      }
+
+      .card h2 {
+        font-size: 19px;
+      }
+
+      .container {
+        width: 94%;
+      }
+
+      .btn {
+        display: block;
+        margin: 9px 0;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Farmer ID महाराष्ट्र 2026: नोंदणी, फायदे, कागदपत्रे व स्टेटस",
+    "description": "महाराष्ट्रातील शेतकऱ्यांसाठी AgriStack Farmer ID ची मराठी माहिती.",
+    "author": {
+      "@type": "Organization",
+      "name": "Shetmitra"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Shetmitra",
+      "url": "https://shetmitra.in/"
+    },
+    "mainEntityOfPage": "https://shetmitra.in/farmer-id.html",
+    "inLanguage": "mr-IN"
+  }
+  </script>
 </head>
 
 <body>
 
-<header>
-<h1>शेतकरी मित्र</h1>
-<p>शेतकऱ्यांसाठी उपयुक्त माहिती केंद्र</p>
+<header class="header">
+  <div class="brand">🌱 शेतकरी मित्र | Shetmitra</div>
+  <p>शेतकऱ्यांसाठी सरकारी योजना आणि शेतीविषयक माहिती केंद्र</p>
 </header>
+
+<nav class="nav">
+  <a href="index.html">मुख्यपृष्ठ</a>
+  <a href="index.html#yojana">शासकीय योजना</a>
+  <a href="about.html">आमच्याबद्दल</a>
+  <a href="contact.html">संपर्क</a>
+</nav>
 
 <main class="container">
 
-<div class="breadcrumb">
-<a href="index.html">मुख्यपृष्ठ</a> / Farmer ID
-</div>
+  <div class="breadcrumb">
+    <a href="index.html">मुख्यपृष्ठ</a> › Farmer ID
+  </div>
 
-<section class="intro">
-<h2>Farmer ID – शेतकरी ओळखपत्र</h2>
-<p>
-महाराष्ट्रातील शेतकऱ्यांसाठी AgriStack अंतर्गत तयार करण्यात आलेली
-Farmer ID ही डिजिटल शेतकरी ओळख आहे. यामध्ये शेतकऱ्याची ओळख
-आणि त्याच्या शेतजमिनीशी संबंधित माहिती जोडण्याची व्यवस्था आहे.
-</p>
-<p>
-शासकीय कृषी योजनांचा लाभ मिळवण्यासाठी Farmer ID महत्त्वाची
-असून MahaDBT शेतकरी पोर्टलवरही तिचा वापर केला जातो.
-</p>
-<a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/" target="_blank" rel="noopener">
-अधिकृत Farmer Registry पोर्टल →
-</a>
-</section>
+  <section class="page-title">
+    <h1>Farmer ID महाराष्ट्र 2026 – शेतकरी ओळखपत्राची संपूर्ण माहिती</h1>
+    <p>AgriStack Farmer ID नोंदणी, फायदे, आवश्यक कागदपत्रे, ऑनलाइन प्रक्रिया आणि स्टेटस तपासणी.</p>
+    <div class="updated">माहिती: डिसेंबर 2026</div>
+  </section>
 
-<section class="content-card">
-<h2>1. Farmer ID म्हणजे काय?</h2>
-<p>
-Farmer ID म्हणजे शेतकऱ्याची डिजिटल ओळख क्रमांक प्रणाली.
-AgriStack अंतर्गत शेतकऱ्याची आधाराशी संबंधित ओळख आणि
-शेतजमिनीची माहिती एकत्र जोडण्याची व्यवस्था केली जाते.
-</p>
-<p>
-यामुळे शेतकऱ्यांची माहिती डिजिटल पद्धतीने उपलब्ध होण्यास
-आणि विविध कृषी सेवांशी जोडण्यास मदत होते.
-</p>
-</section>
+  <section class="card">
+    <h2>Farmer ID म्हणजे काय?</h2>
 
-<section class="content-card">
-<h2>2. AgriStack म्हणजे काय?</h2>
-<p>
-AgriStack हा भारत सरकारचा डिजिटल कृषी उपक्रम आहे.
-शेतकरी, शेतीची जमीन आणि कृषी सेवांशी संबंधित माहिती
-डिजिटल पद्धतीने जोडणे हा त्याचा मुख्य उद्देश आहे.
-</p>
-<p>
-महाराष्ट्रात Farmer Registry पोर्टलद्वारे शेतकऱ्यांची
-नोंदणी केली जाते.
-</p>
-</section>
+    <p>
+      Farmer ID म्हणजे शेतकऱ्याची डिजिटल ओळख. केंद्र सरकारच्या AgriStack उपक्रमांतर्गत
+      शेतकऱ्यांची माहिती डिजिटल पद्धतीने एकत्रित करण्यासाठी ही ओळख प्रणाली तयार करण्यात आली आहे.
+    </p>
 
-<section class="content-card">
-<h2>3. Farmer ID चे फायदे</h2>
-<ul>
-<li>शेतकऱ्याची डिजिटल ओळख तयार होते.</li>
-<li>शेतजमिनीची माहिती जोडण्यास मदत होते.</li>
-<li>कृषी योजनांच्या अर्ज प्रक्रियेत उपयोग होतो.</li>
-<li>MahaDBT पोर्टलवर Farmer ID वापरून लॉगिन करता येते.</li>
-<li>शासकीय कृषी सेवांमध्ये माहितीचा वापर सुलभ होतो.</li>
-<li>शेतकऱ्यांची माहिती डिजिटल स्वरूपात उपलब्ध होते.</li>
-</ul>
-</section>
+    <p>
+      Farmer ID च्या माध्यमातून शेतकऱ्याची ओळख आणि त्याच्याशी संबंधित शेती व जमीनविषयक
+      माहिती डिजिटल प्रणालीशी जोडण्यास मदत होते. यामुळे विविध कृषी सेवा आणि योजनांच्या
+      प्रक्रियेत माहितीचा वापर अधिक सुलभ होऊ शकतो.
+    </p>
 
-<section class="content-card">
-<h2>4. Farmer ID साठी आवश्यक कागदपत्रे</h2>
-<ul>
-<li>आधार कार्ड किंवा आधार क्रमांक.</li>
-<li>आधारशी लिंक असलेला मोबाईल नंबर.</li>
-<li>शेतजमिनीचा 7/12 उतारा.</li>
-<li>जमिनीशी संबंधित आवश्यक माहिती.</li>
-</ul>
-<div class="info">
-टीप: प्रत्यक्ष नोंदणीच्या वेळी पोर्टल किंवा CSC केंद्राकडून
-अतिरिक्त माहिती किंवा कागदपत्रे मागितली जाऊ शकतात.
-</div>
-</section>
+    <div class="info">
+      <strong>लक्षात ठेवा:</strong> Farmer ID ही डिजिटल ओळख आहे. ती कोणत्याही एका
+      विशिष्ट अनुदानाची मंजुरी किंवा पैसे मिळण्याची हमी नाही.
+    </div>
+  </section>
 
-<section class="content-card">
-<h2>5. Farmer ID ऑनलाइन कसा तयार करावा?</h2>
-<ol>
-<li>महाराष्ट्राच्या अधिकृत Farmer Registry पोर्टलला भेट द्या.</li>
-<li>Farmer Registration किंवा Self Registration पर्याय निवडा.</li>
-<li>आवश्यक माहितीनुसार आधार प्रमाणीकरण करा.</li>
-<li>आधारशी लिंक असलेल्या मोबाईलवर आलेला OTP भरा.</li>
-<li>शेतजमिनीशी संबंधित माहिती तपासा.</li>
-<li>आपल्या मालकीच्या जमिनीचे आवश्यक तपशील जोडा.</li>
-<li>माहिती तपासून नोंदणी पूर्ण करा.</li>
-<li>नोंदणी क्रमांक आणि अर्जाची स्थिती जतन करा.</li>
-</ol>
-<a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/" target="_blank" rel="noopener">
-ऑनलाइन नोंदणी करा →
-</a>
-</section>
+  <section class="card">
+    <h2>AgriStack Farmer ID का महत्त्वाचा आहे?</h2>
 
-<section class="content-card">
-<h2>6. CSC केंद्रातून Farmer ID कसा काढावा?</h2>
-<p>
-ज्या शेतकऱ्यांना स्वतः ऑनलाइन नोंदणी करता येत नाही,
-ते जवळच्या Common Service Centre (CSC) म्हणजेच
-नागरी सुविधा केंद्राला भेट देऊ शकतात.
-</p>
-<ol>
-<li>जवळच्या CSC केंद्रात जा.</li>
-<li>आधार कार्ड आणि आधार लिंक मोबाईल सोबत ठेवा.</li>
-<li>7/12 उतारा सोबत ठेवा.</li>
-<li>Farmer ID नोंदणीसाठी आवश्यक माहिती द्या.</li>
-<li>नोंदणीची पावती किंवा Enrollment ID जतन करा.</li>
-</ol>
-</section>
+    <p>
+      महाराष्ट्र शासनाच्या कृषी विभागाच्या योजनांचा लाभ घेण्यासाठी Farmer ID अनिवार्य
+      करण्याबाबत शासन निर्णय घेण्यात आला आहे. MahaDBT Farmer Portal वरही Farmer ID
+      आवश्यक असल्याची सूचना दिली आहे.
+    </p>
 
-<section class="content-card">
-<h2>7. Farmer ID स्टेटस कसे तपासावे?</h2>
-<ol>
-<li>अधिकृत Farmer Registry पोर्टल उघडा.</li>
-<li>Check Enrollment Status पर्याय निवडा.</li>
-<li>Enrollment ID, Farmer ID किंवा Aadhaar Number यापैकी उपलब्ध पर्याय निवडा.</li>
-<li>आवश्यक माहिती भरा.</li>
-<li>Check बटणावर क्लिक करा.</li>
-<li>तुमच्या नोंदणीची स्थिती तपासा.</li>
-</ol>
-<a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/#/checkEnrolmentStatus" target="_blank" rel="noopener">
-स्टेटस तपासा →
-</a>
-</section>
+    <ul>
+      <li>शेतकऱ्याची डिजिटल ओळख तयार होते.</li>
+      <li>शेती आणि जमीनविषयक माहिती जोडण्यास मदत होते.</li>
+      <li>कृषी योजनांच्या अर्ज प्रक्रियेत उपयोग होतो.</li>
+      <li>MahaDBT Farmer Portal वर लॉगिन करण्यासाठी Farmer ID वापरता येतो.</li>
+      <li>शासकीय कृषी सेवांमध्ये माहिती पडताळणी सुलभ होण्यास मदत होते.</li>
+    </ul>
 
-<section class="content-card">
-<h2>8. Farmer ID आणि MahaDBT यांचा संबंध</h2>
-<p>
-महाराष्ट्राच्या MahaDBT Farmer Portal वर कृषी योजनांसाठी
-अर्ज करताना Farmer ID वापरला जातो.
-अधिकृत पोर्टलवरील मार्गदर्शकानुसार कृषी योजनांच्या
-लाभासाठी Farmer ID आवश्यक आहे.
-</p>
-<p>
-पोर्टलवर Farmer ID च्या माध्यमातून लॉगिन करून
-उपलब्ध योजनांची माहिती पाहता येते आणि पात्रतेनुसार
-योजनेसाठी अर्ज करता येतो.
-</p>
-<a class="btn" href="https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin" target="_blank" rel="noopener">
-MahaDBT पोर्टल →
-</a>
-</section>
+    <div class="notice">
+      <strong>महत्त्वाची सूचना:</strong> कृषी विभागाच्या योजनांसाठी Farmer ID
+      15 एप्रिल 2025 पासून अनिवार्य करण्यात आल्याचा शासन निर्णय आहे.
+      मात्र प्रत्येक योजनेची पात्रता, कागदपत्रे आणि मंजुरीचे नियम स्वतंत्र असतात.
+    </div>
+  </section>
 
-<section class="notice">
-<h3>⚠️ महत्त्वाची सूचना</h3>
-<p>
-Farmer ID नोंदणीसाठी केवळ अधिकृत AgriStack पोर्टल किंवा
-अधिकृत CSC केंद्राचा वापर करा. कोणत्याही अनोळखी व्यक्तीला
-आधार क्रमांक, OTP किंवा बँक खात्याची गोपनीय माहिती देऊ नका.
-</p>
-<p>
-शेतजमीन वेगवेगळ्या गावांमध्ये असल्यास त्या सर्व गावांतील
-जमिनीची माहिती एकाच Farmer ID शी जोडणे आवश्यक आहे.
-नोंदणीसाठी संबंधित अधिकृत सूचनांचे पालन करा.
-</p>
-<p>
-Farmer ID ही डिजिटल ओळख आहे. शासनाकडून स्वतंत्र
-भौतिक कार्ड दिले जातेच असे नाही.
-</p>
-</section>
+  <section class="card">
+    <h2>Farmer ID तयार करण्यासाठी आवश्यक कागदपत्रे</h2>
 
-<section class="faq">
-<h2>9. वारंवार विचारले जाणारे प्रश्न (FAQ)</h2>
+    <p>नोंदणी करण्यापूर्वी खालील माहिती आणि कागदपत्रे जवळ ठेवा:</p>
 
-<h3>प्रश्न 1: Farmer ID कोणासाठी आहे?</h3>
-<p>शेतकरी म्हणून नोंदणी करू इच्छिणाऱ्या पात्र शेतकऱ्यांसाठी ही डिजिटल ओळख प्रणाली आहे.</p>
+    <ul>
+      <li>आधार कार्ड किंवा आधार क्रमांक.</li>
+      <li>आधारशी जोडलेला मोबाईल नंबर.</li>
+      <li>जमिनीचा 7/12 उतारा.</li>
+      <li>8-अ उतारा किंवा संबंधित जमीन नोंद माहिती, आवश्यकतेनुसार.</li>
+      <li>जमीन ज्या गावात आहे त्या गावाची आणि सर्वे नंबरची माहिती.</li>
+    </ul>
 
-<h3>प्रश्न 2: Farmer ID काढण्यासाठी आधार आवश्यक आहे का?</h3>
-<p>महाराष्ट्राच्या सामान्य नोंदणी प्रक्रियेत आधार आणि आधार लिंक मोबाईल नंबर आवश्यक असतात.</p>
+    <div class="notice">
+      कागदपत्रांची आवश्यकता प्रकरणानुसार बदलू शकते. नोंदणी करताना अधिकृत पोर्टल
+      किंवा CSC केंद्राकडून दिलेल्या सूचनांचे पालन करा.
+    </div>
+  </section>
 
-<h3>प्रश्न 3: Farmer ID नोंदणी कुठे करावी?</h3>
-<p>अधिकृत AgriStack Farmer Registry पोर्टल किंवा जवळच्या CSC केंद्रातून नोंदणी करता येते.</p>
+  <section class="card">
+    <h2>Farmer ID ऑनलाइन नोंदणी कशी करावी?</h2>
 
-<h3>प्रश्न 4: Farmer ID तयार झाल्यानंतर काय करावे?</h3>
-<p>आपला Farmer ID आणि नोंदणी तपशील जतन करा. आवश्यकतेनुसार MahaDBT पोर्टलवर त्याचा वापर करा.</p>
+    <p>
+      महाराष्ट्र Farmer Registry च्या अधिकृत पोर्टलवर उपलब्ध असलेल्या सुविधांनुसार
+      शेतकरी स्वतः नोंदणी प्रक्रिया करू शकतात.
+    </p>
 
-<h3>प्रश्न 5: Farmer ID स्टेटस कुठे तपासावे?</h3>
-<p>अधिकृत Farmer Registry पोर्टलवरील Check Enrollment Status पर्यायातून तपासता येते.</p>
+    <ol class="steps">
+      <li>महाराष्ट्र Farmer Registry चे अधिकृत पोर्टल उघडा.</li>
+      <li>शेतकरी नोंदणी किंवा नवीन खाते तयार करण्याचा पर्याय निवडा.</li>
+      <li>आधार क्रमांक आणि आवश्यक संमती देऊन e-KYC प्रक्रिया पूर्ण करा.</li>
+      <li>आधारशी जोडलेल्या मोबाईलवर आलेला OTP टाकून पडताळणी करा.</li>
+      <li>पोर्टलवर विचारलेली वैयक्तिक आणि शेतीविषयक माहिती तपासा.</li>
+      <li>जमिनीची माहिती निवडून संबंधित नोंदी योग्य आहेत का ते तपासा.</li>
+      <li>सर्व माहिती तपासल्यानंतर अर्ज सबमिट करा.</li>
+      <li>नोंदणीची पावती किंवा उपलब्ध संदर्भ क्रमांक सुरक्षित ठेवा.</li>
+    </ol>
 
-<h3>प्रश्न 6: एकापेक्षा जास्त गावांत जमीन असल्यास काय करावे?</h3>
-<p>सर्व गावांतील जमिनीची माहिती पहिल्या गावात तयार झालेल्या Farmer ID शी जोडण्याची प्रक्रिया पूर्ण करावी.</p>
-</section>
+    <a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/" target="_blank" rel="noopener noreferrer">
+      अधिकृत Farmer Registry पोर्टल उघडा →
+    </a>
 
-<section class="content-card">
-<h2>10. महत्त्वाच्या अधिकृत लिंक्स</h2>
-<ul>
-<li><a href="https://mhfr.agristack.gov.in/farmer-registry-mh/" target="_blank" rel="noopener">AgriStack Farmer Registry</a></li>
-<li><a href="https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin" target="_blank" rel="noopener">MahaDBT Farmer Portal</a></li>
-<li><a href="https://nanded.gov.in/en/service/agri-stack/" target="_blank" rel="noopener">महाराष्ट्र शासन – AgriStack माहिती</a></li>
-</ul>
-<div class="info">
-<strong>AgriStack महाराष्ट्र हेल्पडेस्क:</strong> 02025712712
-</div>
-</section>
+    <div class="notice">
+      पोर्टलवरील पर्याय किंवा प्रक्रिया बदलू शकतात. स्क्रीनवर दिसणाऱ्या अधिकृत सूचनांनुसार
+      नोंदणी पूर्ण करा. OTP कोणालाही सांगू नका.
+    </div>
+  </section>
 
-<section class="content-card">
-<h2>अस्वीकरण (Disclaimer)</h2>
-<p>
-Shetmitra हे स्वतंत्र कृषी माहिती संकेतस्थळ आहे.
-हे महाराष्ट्र शासनाचे अधिकृत संकेतस्थळ नाही.
-या पेजवरील माहिती शेतकऱ्यांच्या मार्गदर्शनासाठी दिली आहे.
-नोंदणी, पात्रता आणि अद्ययावत नियमांसाठी संबंधित
-शासकीय पोर्टलवरील माहिती अंतिम मानावी.
-</p>
-</section>
+  <section class="card">
+    <h2>CSC केंद्रातून Farmer ID कसा काढावा?</h2>
+
+    <p>
+      ऑनलाइन नोंदणी करताना अडचण येत असल्यास जवळच्या Common Service Centre (CSC)
+      किंवा आपले सरकार सेवा केंद्रात जाऊन मदत घेता येते.
+    </p>
+
+    <ol>
+      <li>जवळच्या CSC किंवा आपले सरकार सेवा केंद्रात जा.</li>
+      <li>Farmer ID नोंदणीसाठी मदत मागा.</li>
+      <li>आधार कार्ड आणि आधारशी जोडलेला मोबाईल सोबत ठेवा.</li>
+      <li>जमिनीची माहिती आणि आवश्यक कागदपत्रे उपलब्ध करून द्या.</li>
+      <li>नोंदणी पूर्ण झाल्यानंतर पावती किंवा संदर्भ क्रमांक घ्या.</li>
+    </ol>
+
+    <div class="info">
+      ज्या शेतकऱ्यांची जमीन एकापेक्षा जास्त गावांमध्ये आहे, त्यांनी सर्व गावांतील
+      जमिनीची माहिती Farmer ID शी जोडली आहे का याची खात्री करावी.
+      अधिकृत पोर्टलवरील सूचनांनुसार इतर गावांतील जमीनही त्याच Farmer ID शी जोडता येते.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID स्टेटस कसे तपासावे?</h2>
+
+    <p>
+      नोंदणी केल्यानंतर अर्जाची सद्यस्थिती तपासण्यासाठी अधिकृत Farmer Registry
+      पोर्टलवरील उपलब्ध Status किंवा Check Enrolment Status सुविधा वापरा.
+    </p>
+
+    <ol class="steps">
+      <li>अधिकृत Farmer Registry पोर्टल उघडा.</li>
+      <li>Check Enrolment Status किंवा उपलब्ध स्टेटस पर्याय निवडा.</li>
+      <li>पोर्टलने विचारलेली आवश्यक माहिती भरा.</li>
+      <li>स्क्रीनवर दिसणारी अर्जाची स्थिती तपासा.</li>
+      <li>अर्ज प्रलंबित किंवा त्रुटीमध्ये असल्यास पोर्टलवरील सूचनांनुसार पुढील कार्यवाही करा.</li>
+    </ol>
+
+    <a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/#/checkEnrolmentStatus" target="_blank" rel="noopener noreferrer">
+      Farmer ID Status तपासा →
+    </a>
+  </section>
+
+  <section class="card">
+    <h2>MahaDBT वर Farmer ID वापरून लॉगिन कसे करावे?</h2>
+
+    <p>
+      महाराष्ट्राच्या MahaDBT Farmer Portal वर कृषी योजनांसाठी अर्ज करताना
+      Farmer ID आधारित लॉगिनची सुविधा उपलब्ध आहे.
+    </p>
+
+    <ol>
+      <li>MahaDBT Farmer Portal उघडा.</li>
+      <li>Individual Farmer हा पर्याय निवडा.</li>
+      <li>Login with Farmer ID पर्याय निवडा.</li>
+      <li>तुमचा Farmer ID टाका.</li>
+      <li>नोंदणीकृत मोबाईलवर आलेला OTP टाका.</li>
+      <li>OTP पडताळणी पूर्ण करून पोर्टलवर प्रवेश करा.</li>
+    </ol>
+
+    <a class="btn" href="https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin" target="_blank" rel="noopener noreferrer">
+      MahaDBT Farmer Portal →
+    </a>
+
+    <p>
+      लॉगिन केल्यानंतर प्रोफाइलमधील माहिती तपासा. अर्ज करण्यापूर्वी संबंधित योजनेची
+      पात्रता आणि आवश्यक कागदपत्रे वाचा.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID नोंदणी करताना येणाऱ्या सामान्य अडचणी</h2>
+
+    <h3>1. मोबाईलवर OTP येत नाही</h3>
+    <p>
+      आधारशी जोडलेला मोबाईल नंबर चालू आहे का ते तपासा. नेटवर्कची अडचण असल्यास
+      थोड्या वेळाने पुन्हा प्रयत्न करा.
+    </p>
+
+    <h3>2. जमिनीची माहिती दिसत नाही</h3>
+    <p>
+      गाव, तालुका, जिल्हा आणि सर्वे नंबर योग्य निवडला आहे का तपासा.
+      जमीन नोंदींमध्ये नाव किंवा तपशील वेगळा असल्यास संबंधित महसूल कार्यालयात
+      नोंदींची पडताळणी करून घ्या.
+    </p>
+
+    <h3>3. अर्ज प्रलंबित दिसतो</h3>
+    <p>
+      अधिकृत पोर्टलवर अर्जाची स्थिती तपासा. आवश्यक पडताळणी पूर्ण होईपर्यंत
+      अर्ज मंजूर होण्यास वेळ लागू शकतो.
+    </p>
+
+    <h3>4. Farmer ID असूनही MahaDBT लॉगिन होत नाही</h3>
+    <p>
+      Farmer ID मंजूर स्थितीत आहे का आणि नोंदणीकृत मोबाईल नंबर योग्य आहे का
+      तपासा. पोर्टलवरील सूचनांचे पालन करा.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID विषयी वारंवार विचारले जाणारे प्रश्न (FAQ)</h2>
+
+    <div class="faq-item">
+      <h3>1. Farmer ID म्हणजे आधार कार्ड आहे का?</h3>
+      <p>
+        नाही. Farmer ID ही AgriStack अंतर्गत तयार होणारी शेतकऱ्याची स्वतंत्र
+        डिजिटल ओळख आहे. आधारचा वापर ओळख पडताळणीसाठी केला जाऊ शकतो.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>2. Farmer ID काढणे आवश्यक आहे का?</h3>
+      <p>
+        महाराष्ट्र कृषी विभागाच्या योजनांचा लाभ घेण्यासाठी Farmer ID अनिवार्य
+        करण्यात आला आहे. संबंधित योजनेच्या अधिकृत नियमांची खात्री करा.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>3. Farmer ID ऑनलाइन काढता येतो का?</h3>
+      <p>
+        होय. अधिकृत महाराष्ट्र Farmer Registry पोर्टलवर उपलब्ध स्वयं-नोंदणी
+        सुविधेद्वारे प्रक्रिया करता येते.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>4. CSC केंद्रातून Farmer ID मिळू शकतो का?</h3>
+      <p>
+        होय. जवळच्या CSC किंवा आपले सरकार सेवा केंद्रातून नोंदणीसाठी मदत घेता येते.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>5. एका शेतकऱ्याची जमीन वेगवेगळ्या गावांत असल्यास काय करावे?</h3>
+      <p>
+        सर्व गावांतील जमिनीची माहिती एकाच Farmer ID शी जोडणे आवश्यक आहे.
+        अधिकृत पोर्टलवरील सूचनांनुसार ही प्रक्रिया पूर्ण करा.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>6. Farmer ID मिळाल्यानंतर प्रत्येक योजनेचा लाभ मिळतो का?</h3>
+      <p>
+        नाही. Farmer ID हा ओळख क्रमांक आहे. प्रत्येक योजनेसाठी पात्रता,
+        अर्ज प्रक्रिया, कागदपत्रे आणि मंजुरीचे स्वतंत्र नियम असतात.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>7. Farmer ID साठी कोणतीही फी लागते का?</h3>
+      <p>
+        नोंदणीसंबंधी शुल्क किंवा CSC सेवा शुल्क लागू आहे का, हे अधिकृत पोर्टल
+        किंवा संबंधित सेवा केंद्रात आधी तपासा. कोणालाही अनधिकृत पैसे देऊ नका.
+      </p>
+    </div>
+
+    <div class="faq-item">
+      <h3>8. Farmer ID चे कार्ड मिळते का?</h3>
+      <p>
+        Farmer ID ही डिजिटल ओळख आहे. स्वतंत्र भौतिक कार्ड मिळते असे गृहीत धरू नका.
+        अधिकृत पोर्टलवर उपलब्ध असलेली डिजिटल माहिती आणि पावती सुरक्षित ठेवा.
+      </p>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>महत्त्वाच्या अधिकृत वेबसाइट्स</h2>
+
+    <p>Farmer ID आणि कृषी योजनांसाठी खालील सरकारी पोर्टलचा वापर करा.</p>
+
+    <ul>
+      <li>
+        <a href="https://mhfr.agristack.gov.in/farmer-registry-mh/" target="_blank" rel="noopener noreferrer">
+          महाराष्ट्र AgriStack Farmer Registry
+        </a>
+      </li>
+      <li>
+        <a href="https://mahadbt.maharashtra.gov.in/Farmer/AgriLogin/AgriLogin" target="_blank" rel="noopener noreferrer">
+          MahaDBT Farmer Portal
+        </a>
+      </li>
+      <li>
+        <a href="https://mahadbt.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">
+          MahaDBT अधिकृत वेबसाइट
+        </a>
+      </li>
+      <li>
+        <a href="https://gr.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">
+          महाराष्ट्र शासन शासन निर्णय पोर्टल
+        </a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>शेतकरी मित्रची महत्त्वाची सूचना</h2>
+
+    <div class="notice">
+      ही माहिती शेतकऱ्यांच्या मार्गदर्शनासाठी तयार करण्यात आली आहे.
+      शेतकरी मित्र (Shetmitra) ही स्वतंत्र माहिती देणारी वेबसाइट आहे.
+      ही महाराष्ट्र शासनाची अधिकृत वेबसाइट नाही.
+
+      <br><br>
+
+      Farmer ID नोंदणी करताना फक्त अधिकृत सरकारी पोर्टलचा वापर करा.
+      तुमचा आधार OTP, बँक तपशील, पासवर्ड किंवा इतर गोपनीय माहिती
+      कोणत्याही अनोळखी व्यक्तीला देऊ नका.
+
+      <br><br>
+
+      सरकारी नियम, पात्रता आणि अर्ज प्रक्रियेत बदल होऊ शकतात.
+      अर्ज करण्यापूर्वी संबंधित सरकारी पोर्टलवरील नवीनतम माहिती तपासा.
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>इतर शासकीय योजनांची माहिती</h2>
+    <p>शेतकऱ्यांसाठी इतर योजनांची माहिती वाचण्यासाठी मुख्यपृष्ठाला भेट द्या.</p>
+    <a href="index.html#yojana" class="btn">सर्व योजना पहा →</a>
+    <a href="index.html" class="btn">मुख्यपृष्ठावर जा</a>
+  </section>
 
 </main>
 
-<footer>
-<p>© 2026 Shetmitra | शेतकऱ्यांसाठी माहिती केंद्र</p>
-<a href="index.html">मुख्यपृष्ठ</a> |
-<a href="about.html">आमच्याबद्दल</a> |
-<a href="contact.html">संपर्क</a> |
-<a href="privacy.html">गोपनीयता धोरण</a>
+<footer class="footer">
+  <p><strong>🌱 Shetmitra – शेतकऱ्यांसाठी माहिती केंद्र</strong></p>
+  <p>शेती, शासकीय योजना आणि शेतकरी मार्गदर्शन</p>
+  <p style="margin-top:10px;">
+    <a href="about.html">आमच्याबद्दल</a> |
+    <a href="privacy.html">Privacy Policy</a> |
+    <a href="disclaimer.html">Disclaimer</a> |
+    <a href="contact.html">संपर्क</a>
+  </p>
+  <p style="margin-top:12px;">© 2026 Shetmitra. All Rights Reserved.</p>
 </footer>
 
 </body>
