@@ -21,263 +21,51 @@
 <meta property="og:url" content="https://shetmitra.in/mruda-arogya-patrika.html">
 
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,"Noto Sans Devanagari",sans-serif;background:#f5f8f3;color:#26352a;line-height:1.8;font-size:16px}
+a{color:#176b37;text-decoration:none}a:hover{text-decoration:underline}
+.site-header{background:linear-gradient(120deg,#14532d,#26934b);color:#fff;padding:13px 18px}
+.header-inner{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
+.brand-icon{font-size:32px}
+.brand strong{display:block;font-size:22px;line-height:1.35}
+.brand small{display:block;font-size:12px;color:#e5f5e8}
+.main-nav{display:flex;align-items:center;gap:7px}
+.main-nav a{color:#fff;text-decoration:none;padding:8px 10px;border-radius:7px;font-size:14px;font-weight:500}
+.main-nav a:hover,.main-nav a:focus{background:rgba(255,255,255,.16)}
+.menu-toggle{display:none;background:#fff;color:#176b32;border:0;border-radius:7px;padding:9px 12px;font-size:15px;font-weight:bold;cursor:pointer}
+.breadcrumb{max-width:1100px;margin:0 auto;padding:12px 16px;font-size:14px;color:#637267}
+.breadcrumb a{color:#16803c}
+.container{width:92%;max-width:900px;margin:20px auto}
+.hero{background:linear-gradient(135deg,#e1f5e5,#f6fff6);color:#26352a;padding:22px 19px;border:1px solid #c7e8ce;border-left:5px solid #237b42;border-radius:13px;margin-bottom:18px}
+.hero h1{color:#14532d;font-size:25px;line-height:1.5;margin-bottom:8px}
+.hero p{color:#415347;font-size:15px}.updated{font-size:12px;color:#65756a;margin-top:8px}
+.card{background:#fff;padding:20px;margin-bottom:16px;border-radius:12px;border:1px solid #e3ebe4;box-shadow:0 3px 10px rgba(0,0,0,.03)}
+.card h2{color:#14532d;font-size:21px;margin-bottom:12px;border-left:4px solid #2c914d;padding-left:11px;line-height:1.5}
+.card h3{color:#216b39;font-size:17px;margin:15px 0 7px}
+.card p{margin-bottom:10px}.card ul,.card ol{padding-left:23px;margin:8px 0 12px}.card li{margin-bottom:7px}
+.info{background:#edf7ef;border-left:5px solid #2b914d;padding:14px;border-radius:8px;margin:14px 0}
+.notice{background:#fff8df;border-left:5px solid #e2b638;padding:15px;border-radius:8px;margin:14px 0;color:#57491c}
+.table-wrap{overflow-x:auto;margin:13px 0}
+table{width:100%;min-width:490px;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid #dce7dd;padding:10px;text-align:left;vertical-align:top}
+th{background:#eaf5ec;color:#14532d}tr:nth-child(even){background:#f8fbf8}
+.steps{list-style:none;padding-left:0!important;counter-reset:step}
+.steps li{counter-increment:step;position:relative;padding:5px 5px 10px 43px;min-height:42px}
+.btn{display:inline-block;background:#176536;color:#fff!important;padding:10px 16px;border-radius:7px;margin:6px 5px 5px 0;font-weight:bold}
+.btn:hover{background:#105329;text-decoration:none}
+.footer{background:#174d2b;color:#fff;text-align:center;padding:23px 14px;margin-top:30px;font-size:13px}
+.footer a{color:#e2ffe8;margin:4px 8px;display:inline-block}
+@media(max-width:760px){
+ .header-inner{flex-wrap:wrap}.brand strong{font-size:20px}
+ .menu-toggle{display:block;margin-left:auto}
+ .main-nav{display:none;flex:0 0 100%;flex-direction:column;align-items:stretch;padding:8px 0 3px}
+ .main-nav.open{display:flex}.main-nav a{padding:10px 12px;background:rgba(255,255,255,.09)}
+ .container{margin:14px auto;width:94%}.card{padding:15px}
+ .hero{padding:19px 15px}.hero h1{font-size:22px}.card h2{font-size:19px}
 }
-
-body{
-  font-family:Arial,"Noto Sans Devanagari",sans-serif;
-  background:#f4f8f4;
-  color:#26332a;
-  line-height:1.8;
-  font-size:16px;
-}
-
-a{
-  color:#176b37;
-  text-decoration:none;
-}
-
-a:hover{
-  text-decoration:underline;
-}
-
-.header{
-  background:linear-gradient(135deg,#14532d,#237b42);
-  color:#fff;
-  padding:24px 15px;
-  text-align:center;
-}
-
-.brand{
-  font-size:27px;
-  font-weight:800;
-  color:#fff;
-}
-
-.header p{
-  font-size:14px;
-  color:#e5f5e9;
-  margin-top:5px;
-}
-
-.nav{
-  background:#fff;
-  padding:11px;
-  text-align:center;
-  border-bottom:1px solid #e1e9e2;
-}
-
-.nav a{
-  display:inline-block;
-  margin:3px 9px;
-  font-size:14px;
-  font-weight:600;
-}
-
-.container{
-  width:92%;
-  max-width:900px;
-  margin:22px auto;
-}
-
-.breadcrumb{
-  font-size:13px;
-  color:#66756a;
-  margin-bottom:15px;
-}
-
-.hero{
-  background:linear-gradient(135deg,#14532d,#237b42);
-  color:#fff;
-  padding:24px 19px;
-  border-radius:13px;
-  margin-bottom:18px;
-}
-
-.hero h1{
-  color:#fff;
-  font-size:25px;
-  line-height:1.5;
-  margin-bottom:8px;
-}
-
-.hero p{
-  color:#eaf7ed;
-  font-size:14px;
-}
-
-.updated{
-  font-size:12px;
-  color:#e5f5e9;
-  margin-top:8px;
-}
-
-.card{
-  background:#fff;
-  padding:21px;
-  margin-bottom:17px;
-  border-radius:12px;
-  border:1px solid #e3ebe4;
-  box-shadow:0 3px 12px rgba(0,0,0,.035);
-}
-
-.card h2{
-  color:#14532d;
-  font-size:21px;
-  margin-bottom:12px;
-  border-left:4px solid #2c914d;
-  padding-left:11px;
-  line-height:1.5;
-}
-
-.card h3{
-  color:#216b39;
-  font-size:17px;
-  margin:15px 0 7px;
-}
-
-.card p{
-  margin-bottom:10px;
-}
-
-.card ul,.card ol{
-  padding-left:23px;
-  margin:8px 0 12px;
-}
-
-.card li{
-  margin-bottom:7px;
-}
-
-.info{
-  background:#edf7ef;
-  border-left:5px solid #2b914d;
-  padding:14px;
-  border-radius:8px;
-  margin:14px 0;
-}
-
-.notice{
-  background:#fff8df;
-  border-left:5px solid #e2b638;
-  padding:15px;
-  border-radius:8px;
-  margin:14px 0;
-  color:#57491c;
-}
-
-.table-wrap{
-  overflow-x:auto;
-  margin:13px 0;
-}
-
-table{
-  width:100%;
-  min-width:490px;
-  border-collapse:collapse;
-  font-size:14px;
-}
-
-th,td{
-  border:1px solid #dce7dd;
-  padding:10px;
-  text-align:left;
-  vertical-align:top;
-}
-
-th{
-  background:#eaf5ec;
-  color:#14532d;
-}
-
-tr:nth-child(even){
-  background:#f8fbf8;
-}
-
-.steps{
-  list-style:none;
-  padding-left:0!important;
-  counter-reset:step;
-}
-
-.steps li{
-  counter-increment:step;
-  position:relative;
-  padding:5px 5px 10px 43px;
-  min-height:42px;
-}
-
-.steps li:before{
-  content:counter(step);
-  position:absolute;
-  left:0;
-  top:3px;
-  background:#176b37;
-  color:#fff;
-  width:29px;
-  height:29px;
-  line-height:29px;
-  text-align:center;
-  border-radius:50%;
-  font-weight:bold;
-}
-
-.btn{
-  display:inline-block;
-  background:#176b37;
-  color:#fff;
-  padding:11px 17px;
-  margin:7px 5px 5px 0;
-  border-radius:7px;
-  font-size:14px;
-  font-weight:700;
-  text-align:center;
-}
-
-.btn:hover{
-  background:#104c28;
-  color:#fff;
-  text-decoration:none;
-}
-
-.faq{
-  padding:12px 0;
-  border-bottom:1px solid #e5eae5;
-}
-
-.faq:last-child{
-  border-bottom:none;
-}
-
-.faq h3{
-  margin-top:0;
-}
-
-.footer{
-  background:#123e25;
-  color:#eaf5ec;
-  padding:23px 15px;
-  text-align:center;
-  font-size:13px;
-  margin-top:30px;
-}
-
-.footer a{
-  color:#fff;
-}
-
-@media(max-width:600px){
-  body{font-size:15px;}
-  .brand{font-size:24px;}
-  .hero h1{font-size:21px;}
-  .card{padding:16px;}
-  .card h2{font-size:19px;}
-  .container{width:94%;}
-  .btn{display:block;margin:9px 0;}
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 
 <script type="application/ld+json">
@@ -303,17 +91,24 @@ tr:nth-child(even){
 
 <body>
 
-<header class="header">
-  <div class="brand">🌱 शेतकरी मित्र | Shetmitra</div>
-  <p>शेतकऱ्यांसाठी सरकारी योजना आणि शेतीविषयक माहिती केंद्र</p>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="brand-icon">🌱</span>
+      <span><strong>शेतकरी मित्र</strong><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainMenu">☰ मेनू</button>
+    <nav class="main-nav" id="mainMenu" aria-label="मुख्य मेनू">
+      <a href="index.html">मुख्यपृष्ठ</a>
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
 
-<nav class="nav">
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">शासकीय योजना</a>
-  <a href="about.html">आमच्याबद्दल</a>
-  <a href="contact.html">संपर्क</a>
-</nav>
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">मुख्यपृष्ठ</a> › <span aria-current="page">मृदा आरोग्य पत्रिका</span></nav>
 
 <main class="container">
 
@@ -839,18 +634,30 @@ Soil Health Card अधिकृत पोर्टल
 </main>
 
 <footer class="footer">
-<p><strong>🌱 Shetmitra – शेतकऱ्यांसाठी माहिती केंद्र</strong></p>
-<p>शेती, शासकीय योजना आणि शेतकरी मार्गदर्शन</p>
-
+<p><strong>🌱 शेतकरी मित्र – Shetmitra</strong></p>
+<p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
 <p style="margin-top:10px;">
-<a href="about.html">आमच्याबद्दल</a> |
-<a href="privacy.html">Privacy Policy</a> |
-<a href="disclaimer.html">Disclaimer</a> |
+<a href="index.html">मुख्यपृष्ठ</a>
+<a href="about.html">आमच्याबद्दल</a>
 <a href="contact.html">संपर्क</a>
+<a href="privacy-policy.html">गोपनीयता धोरण</a>
+<a href="disclaimer.html">अस्वीकरण</a>
 </p>
-
-<p style="margin-top:12px;">© 2026 Shetmitra. All Rights Reserved.</p>
+<p style="margin-top:12px;">© 2026 Shetmitra. सर्व हक्क राखीव.</p>
 </footer>
-
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const mainMenu = document.getElementById("mainMenu");
+menuToggle.addEventListener("click", () => {
+  const isOpen = mainMenu.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+mainMenu.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    mainMenu.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+</script>
 </body>
 </html>
