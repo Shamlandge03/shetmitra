@@ -6,95 +6,236 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>आमच्याबद्दल | शेतकरी मित्र - Shetmitra.in</title>
-
-<meta name="description" content="Shetmitra.in शेतकरी मित्र या माहितीपर वेबसाइटवर शेतकरी योजना, अनुदान, कृषी, पशुसंवर्धन आणि सरकारी योजनांची माहिती सोप्या मराठीत मिळवा.">
+<meta name="description" content="शेतकरी मित्र ही स्वतंत्र मराठी माहितीपर वेबसाइट आहे. येथे शेतकरी योजना, कृषी अनुदान, शेती मार्गदर्शन आणि पशुसंवर्धन यांची माहिती मिळवा.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://shetmitra.in/about.html">
 
 <style>
 *{box-sizing:border-box}
+
 body{
   margin:0;
   font-family:Arial,"Noto Sans Devanagari",sans-serif;
   background:#f3f7f2;
   color:#26352b;
-  line-height:1.85;
+  line-height:1.8;
 }
-header{
-  background:linear-gradient(135deg,#145c32,#258447);
+
+.site-header{
+  background:linear-gradient(135deg,#14532d,#237b42);
   color:white;
-  text-align:center;
-  padding:32px 15px;
 }
-header h1{margin:0;font-size:29px}
-header p{margin:8px 0 0}
-nav{
-  background:#104b29;
-  padding:12px;
-  text-align:center;
+
+.wrap{
+  max-width:1100px;
+  margin:auto;
+  padding:0 16px;
 }
-nav a{
+
+.top{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+  padding-top:12px;
+  padding-bottom:12px;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
   color:white;
   text-decoration:none;
+  font-size:21px;
   font-weight:bold;
-  margin:0 10px;
 }
+
+.logo{font-size:29px}
+
+.brand small{
+  font-size:12px;
+  font-weight:normal;
+  display:block;
+}
+
+.nav{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.nav a{
+  color:white;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:bold;
+}
+
+.nav a:hover{text-decoration:underline}
+
+.menu-toggle{
+  display:none;
+  background:transparent;
+  border:1px solid rgba(255,255,255,.7);
+  color:white;
+  padding:8px 12px;
+  border-radius:7px;
+  font-size:14px;
+}
+
+.page-title{
+  background:#e7f2e8;
+  text-align:center;
+  padding:28px 15px;
+}
+
+.page-title h1{
+  color:#14532d;
+  margin:0;
+  font-size:27px;
+}
+
+.page-title p{
+  margin:6px 0 0;
+  color:#526457;
+}
+
 .container{
   max-width:900px;
   margin:25px auto;
-  padding:15px;
+  padding:0 15px;
 }
+
 .card{
   background:white;
-  padding:24px;
-  margin-bottom:20px;
-  border-radius:14px;
-  box-shadow:0 3px 12px rgba(0,0,0,.06);
-  border-left:4px solid #258447;
+  padding:22px;
+  margin-bottom:17px;
+  border-radius:12px;
+  box-shadow:0 2px 9px rgba(0,0,0,.05);
+  border-left:4px solid #237b42;
 }
-h2{color:#176b38;margin-top:0}
+
+h2{
+  color:#176b38;
+  font-size:21px;
+  margin:0 0 12px;
+}
+
+p{margin:0 0 12px}
+p:last-child{margin-bottom:0}
+
 ul{padding-left:22px}
-li{margin-bottom:8px}
+li{margin-bottom:7px}
+
 .notice{
   background:#edf7ed;
-  padding:15px;
-  border-radius:10px;
+  border-left:4px solid #237b42;
+  padding:14px;
+  border-radius:8px;
 }
+
+.content-link{
+  color:#176b38;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+.content-link:hover{text-decoration:underline}
+
 footer{
   background:#104b29;
   color:white;
   text-align:center;
   padding:22px 15px;
+  margin-top:30px;
 }
-footer a{color:white;text-decoration:none}
-@media(max-width:600px){
-  header h1{font-size:23px}
-  .container{padding:10px}
-  .card{padding:18px}
-  nav a{display:inline-block;margin:5px}
+
+footer p{margin:5px 0}
+
+footer a{
+  color:white;
+  text-decoration:none;
+  margin:0 5px;
+}
+
+footer a:hover{text-decoration:underline}
+
+@media(max-width:700px){
+  .top{gap:10px}
+  .brand{font-size:19px}
+  .menu-toggle{display:block;margin-left:auto}
+
+  .nav{
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:0;
+    padding:5px 0;
+  }
+
+  .nav.open{display:flex}
+
+  .nav a{
+    width:100%;
+    padding:10px 5px;
+    border-top:1px solid rgba(255,255,255,.15);
+  }
+
+  .page-title{padding:22px 12px}
+  .page-title h1{font-size:23px}
+  .container{margin:17px auto;padding:0 12px}
+  .card{padding:17px;margin-bottom:13px}
+  h2{font-size:19px}
 }
 </style>
 </head>
 
 <body>
 
-<header>
-<h1>शेतकरी मित्र – Shetmitra.in</h1>
-<p>शेतकऱ्यांसाठी माहितीचे डिजिटल व्यासपीठ</p>
+<header class="site-header">
+  <div class="wrap top">
+
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>
+        शेतकरी मित्र
+        <small>शेतकऱ्यांसाठी माहिती केंद्र</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+      aria-expanded="false" aria-controls="mainNav">
+      ☰ मेनू
+    </button>
+
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html">मुख्यपृष्ठ</a>
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+    </nav>
+
+  </div>
 </header>
 
-<nav>
-<a href="index.html">मुख्यपृष्ठ</a>
-<a href="about.html">आमच्याबद्दल</a>
-<a href="contact.html">संपर्क</a>
-</nav>
+<section class="page-title">
+  <h1>आमच्याबद्दल</h1>
+  <p>शेतकऱ्यांसाठी उपयुक्त माहितीचे डिजिटल व्यासपीठ</p>
+</section>
 
-<div class="container">
+<main class="container">
 
 <section class="card">
-<h2>आमच्याबद्दल</h2>
+<h2>शेतकरी मित्र विषयी</h2>
 
 <p>
 शेतकरी मित्र (Shetmitra.in) ही शेतकरी बांधवांना
-शेतीविषयक माहिती, सरकारी योजना, अनुदान,
+शेतीविषयक माहिती, सरकारी योजना, कृषी अनुदान,
 कृषी यांत्रिकीकरण, पशुसंवर्धन आणि विविध
 शासकीय योजनांची माहिती सोप्या मराठी भाषेत
 उपलब्ध करून देण्यासाठी तयार केलेली स्वतंत्र
@@ -102,10 +243,9 @@ footer a{color:white;text-decoration:none}
 </p>
 
 <p>
-शेतकऱ्यांना विविध योजनांची माहिती सहज मिळावी,
-योजनांची पात्रता, आवश्यक कागदपत्रे आणि अर्ज
-प्रक्रिया समजावी, यासाठी या वेबसाइटच्या माध्यमातून
-माहिती देण्याचा प्रयत्न केला जातो.
+शेतकऱ्यांना विविध योजनांची पात्रता, आवश्यक
+कागदपत्रे, फायदे आणि अर्ज प्रक्रिया समजण्यास
+मदत करणे हा या वेबसाइटचा मुख्य उद्देश आहे.
 </p>
 </section>
 
@@ -115,9 +255,9 @@ footer a{color:white;text-decoration:none}
 <p>
 ग्रामीण भागातील शेतकरी आणि नागरिकांपर्यंत
 महत्त्वाची माहिती डिजिटल माध्यमातून पोहोचवणे.
-सरकारी योजनांची माहिती, कृषीविषयक अपडेट्स
-आणि उपयुक्त मार्गदर्शन एकाच ठिकाणी उपलब्ध
-करून देणे हे आमचे प्रमुख उद्दिष्ट आहे.
+सरकारी योजनांची माहिती आणि शेतीविषयक
+उपयुक्त मार्गदर्शन एकाच ठिकाणी उपलब्ध
+करून देण्याचा आमचा प्रयत्न आहे.
 </p>
 </section>
 
@@ -132,26 +272,24 @@ footer a{color:white;text-decoration:none}
 <li>पशुसंवर्धन आणि पशुपालन योजना</li>
 <li>शासकीय योजनांसाठी आवश्यक कागदपत्रे</li>
 <li>ऑनलाइन अर्ज प्रक्रिया आणि मार्गदर्शन</li>
-<li>शेतकऱ्यांसाठी महत्त्वाचे सरकारी अपडेट्स</li>
+<li>पीक लागवड, कीड व रोग व्यवस्थापन आणि हवामानविषयक माहिती</li>
 </ul>
 </section>
 
 <section class="card">
-<h2>माहिती कुठून मिळवली जाते?</h2>
+<h2>माहितीचे स्रोत आणि पडताळणी</h2>
 
 <p>
 योजनांबद्दल माहिती देताना संबंधित सरकारी विभाग,
-अधिकृत पोर्टल, सार्वजनिक सूचना आणि उपलब्ध
-अधिकृत स्रोतांचा संदर्भ घेण्याचा प्रयत्न केला जातो.
-वाचकांना संबंधित अधिकृत वेबसाइटवर माहिती
-तपासण्यास प्रोत्साहित केले जाते.
+अधिकृत पोर्टल, शासन निर्णय आणि सार्वजनिक
+सूचनांचा संदर्भ घेण्याचा प्रयत्न केला जातो.
 </p>
 
 <p>
 योजनांचे नियम, पात्रता, अर्जाची अंतिम तारीख
 आणि अनुदानाची रक्कम वेळोवेळी बदलू शकते.
 त्यामुळे अर्ज करण्यापूर्वी संबंधित विभागाच्या
-अधिकृत सूचनांची खात्री करावी.
+अधिकृत वेबसाइटवरील नवीनतम सूचना तपासाव्यात.
 </p>
 </section>
 
@@ -159,28 +297,28 @@ footer a{color:white;text-decoration:none}
 <h2>माहिती अपडेट करण्याची पद्धत</h2>
 
 <p>
-वेबसाइटवरील उपलब्ध माहितीमध्ये बदल झाल्यास
-आणि नवीन योजना किंवा अपडेट्स उपलब्ध झाल्यास
-माहिती सुधारित करण्याचा प्रयत्न केला जातो.
-वाचकांना योग्य आणि उपयुक्त माहिती मिळावी,
-यासाठी माहितीची पडताळणी महत्त्वाची मानली जाते.
+नवीन योजना, शासन निर्णय किंवा उपलब्ध
+अधिकृत माहितीमध्ये बदल झाल्यास वेबसाइटवरील
+संबंधित माहिती सुधारित करण्याचा प्रयत्न केला जातो.
+वाचकांना उपयुक्त आणि समजण्यास सोपी माहिती
+मिळावी याला महत्त्व दिले जाते.
 </p>
 </section>
 
 <section class="card">
-<h2>वाचकांसाठी मार्गदर्शन</h2>
+<h2>वाचकांसाठी महत्त्वाचे मार्गदर्शन</h2>
 
 <p>
 या वेबसाइटवरील माहितीचा उपयोग योजनांविषयी
-प्राथमिक माहिती आणि मार्गदर्शन मिळवण्यासाठी
-करावा. कोणत्याही योजनेसाठी अर्ज करण्यापूर्वी
-अधिकृत नियम, पात्रता आणि कागदपत्रांची माहिती
-संबंधित सरकारी विभागाकडून तपासून घ्यावी.
+प्राथमिक माहिती आणि मार्गदर्शन मिळवण्यासाठी करावा.
+कोणत्याही योजनेसाठी अर्ज करण्यापूर्वी अधिकृत
+नियम, पात्रता आणि कागदपत्रांची माहिती संबंधित
+सरकारी विभागाकडून तपासून घ्यावी.
 </p>
 </section>
 
 <section class="card">
-<h2>माहितीमध्ये सुधारणा</h2>
+<h2>माहितीमध्ये सुधारणा किंवा सूचना</h2>
 
 <p>
 वेबसाइटवरील कोणत्याही माहितीमध्ये त्रुटी,
@@ -190,7 +328,7 @@ footer a{color:white;text-decoration:none}
 </p>
 
 <p>
-<a href="contact.html">आमच्याशी संपर्क साधा</a>
+<a class="content-link" href="contact.html">आमच्याशी संपर्क साधा →</a>
 </p>
 </section>
 
@@ -213,17 +351,32 @@ Shetmitra.in ही स्वतंत्र माहितीपर वेब�
 </div>
 </section>
 
-</div>
+</main>
 
 <footer>
 <p>© 2026 Shetmitra.in | शेतकरी मित्र</p>
 
 <p>
+<a href="index.html">मुख्यपृष्ठ</a> |
+<a href="about.html">आमच्याबद्दल</a> |
+<a href="contact.html">संपर्क</a>
+</p>
+
+<p>
 <a href="privacy.html">Privacy Policy</a> |
-<a href="disclaimer.html">Disclaimer</a> |
-<a href="contact.html">Contact Us</a>
+<a href="disclaimer.html">Disclaimer</a>
 </p>
 </footer>
+
+<script>
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.querySelector("#mainNav");
+
+menuButton.addEventListener("click", function(){
+  const isOpen = mainNav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", isOpen);
+});
+</script>
 
 </body>
 </html>
