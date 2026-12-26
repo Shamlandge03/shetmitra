@@ -5,9 +5,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>हवामान व शेती | शेतकरी मित्र</title>
+<title>हवामान व शेती मार्गदर्शन: पाऊस, तापमान, पेरणी व पीक संरक्षण | शेतकरी मित्र</title>
+<meta name="description" content="शेतकऱ्यांसाठी हवामान अंदाज समजून घेणे, पेरणी व सिंचन नियोजन, फवारणीची काळजी, अतिवृष्टी-दुष्काळ व्यवस्थापन आणि कापूस, सोयाबीनसह प्रमुख पिकांसाठी हवामान मार्गदर्शन.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#14532d">
+<link rel="canonical" href="https://shetmitra.in/havaman-sheti.html">
 
-<meta name="description" content="हवामानाचा शेतीवर होणारा परिणाम, पाऊस, तापमान, वारा, आर्द्रता, हवामान अंदाज, पेरणी, सिंचन, फवारणी आणि पीक संरक्षण याबद्दल शेतकऱ्यांसाठी सविस्तर मार्गदर्शन.">
+
 
 <meta name="keywords" content="हवामान व शेती, हवामान अंदाज, शेती हवामान, पाऊस, पेरणी नियोजन, सिंचन व्यवस्थापन, पीक संरक्षण, महाराष्ट्र शेतकरी">
 
@@ -15,205 +19,112 @@
 <link rel="canonical" href="https://shetmitra.in/havaman-sheti.html">
 
 <style>
-:root {
-  --green:#14532d;
-  --green2:#237b42;
-  --light:#f0fdf4;
-  --border:#dce9df;
-  --text:#26332a;
+:root{--green:#14532d;--green2:#237b42;--bg:#f5faf5;--text:#24352a;--muted:#66736a;--border:#dce8df;--gold:#f4ce70}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--green2)}
+.wrap{width:min(1000px,92%);margin:auto}
+.site-header{background:var(--green);color:#fff;box-shadow:0 3px 14px #123d2220}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small{font-size:11px;font-weight:500;color:#e2f2e5}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.nav{display:flex;align-items:center;gap:8px}
+.nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 10px;border-radius:8px}
+.nav a:hover,.nav a:focus{background:#ffffff20}
+.menu-toggle{display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+.hero{background:linear-gradient(120deg,#104323,#237b42 68%,#398b50);color:#fff;padding:clamp(27px,5vw,43px) 0}
+.tag{display:inline-block;border:1px solid #ffffff70;background:#ffffff12;border-radius:30px;padding:5px 12px;font-size:12px}
+.hero h1{font-size:clamp(25px,4.5vw,36px);line-height:1.3;margin:12px 0 8px}
+.hero p{color:#e5f4e8;max-width:760px;font-size:15px;margin:0}
+main{padding:18px 0 38px}
+.breadcrumb{font-size:13px;color:var(--muted);margin:0 0 12px}
+.breadcrumb a{color:var(--green2);text-decoration:none}
+.intro{font-size:15px;color:#4e5e53}
+section{margin:17px 0;scroll-margin-top:18px}
+h2{color:var(--green);margin:0 0 8px;font-size:clamp(19px,3vw,23px);line-height:1.4}
+h3{color:var(--green);margin:12px 0 5px;font-size:17px;line-height:1.45}
+p{margin:8px 0}
+.card{background:#fff;border:1px solid var(--border);border-radius:13px;padding:15px;margin:12px 0;box-shadow:0 3px 12px #153e2008}
+.card>h2:first-child,.card>h3:first-child{margin-top:0}
+.notice{background:#fff8e6;border:1px solid #f0d99b;border-left:4px solid #d49b20;border-radius:11px;padding:12px 14px;margin:16px 0;font-size:14px}
+.info{background:#eff8f0;border:1px solid #cfe4d3;border-left:4px solid var(--green2);border-radius:11px;padding:12px 14px;margin:14px 0;font-size:14px}
+.warning{background:#fff8e8;border:1px solid #f0dfb5;border-left:4px solid #d69e24;border-radius:10px;padding:12px;margin:13px 0;font-size:14px}
+ul,ol{padding-left:23px;margin:8px 0}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;background:#fff;font-size:14px}
+th,td{border:1px solid var(--border);padding:9px;text-align:left;vertical-align:top}
+th{background:#e8f5eb;color:var(--green)}
+.table-wrap{overflow-x:auto;border-radius:10px}
+.quick-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.quick-item{background:#f7fbf7;border:1px solid var(--border);border-radius:10px;padding:11px}
+.quick-item strong{display:block;color:var(--green);margin-bottom:3px}
+details{background:#fff;border:1px solid var(--border);padding:12px 14px;border-radius:10px;margin:8px 0;font-size:14px}
+summary{cursor:pointer;font-weight:750;color:var(--green)}
+details p{color:var(--muted);margin:8px 0 0}
+.link-list a{font-weight:700}
+footer{background:#103d23;color:#e4f2e7;padding:22px 0;font-size:13px}
+footer a{color:#fff}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footlinks{display:flex;gap:12px;flex-wrap:wrap}
+.footlinks a{text-decoration:none}
+.footlinks a:hover{text-decoration:underline}
+@media(max-width:800px){
+ .top{min-height:68px}
+ .menu-toggle{display:inline-flex;align-items:center;gap:7px}
+ .nav{display:none;position:absolute;z-index:20;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}
+ .nav.open{display:flex}
+ .nav a{padding:11px 12px;font-size:14px}
+ .site-header{position:relative}
 }
-
-* {
-  box-sizing:border-box;
+@media(max-width:520px){
+ .wrap{width:92%}
+ .hero{padding:26px 0}
+ .hero p{font-size:14px}
+ .card{padding:12px;border-radius:11px}
+ h3{font-size:16px}
+ .notice,.info,.warning{font-size:13px}
+ .quick-grid{grid-template-columns:1fr}
+ table{font-size:12px;min-width:520px}
+ th,td{padding:7px}
+ .foot{display:block}
+ .footlinks{margin-top:12px;gap:10px 14px}
 }
-
-body {
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f7faf7;
-  color:var(--text);
-  line-height:1.75;
-}
-
-header {
-  background:var(--green);
-  color:white;
-  padding:17px 14px;
-  text-align:center;
-}
-
-header h1 {
-  margin:0;
-  font-size:25px;
-  color:white;
-}
-
-header p {
-  margin:4px 0 0;
-  font-size:14px;
-}
-
-nav {
-  background:var(--green2);
-  padding:10px;
-  text-align:center;
-}
-
-nav a {
-  color:white;
-  text-decoration:none;
-  margin:0 9px;
-  font-size:14px;
-  font-weight:bold;
-}
-
-.container {
-  max-width:950px;
-  margin:auto;
-  padding:15px;
-}
-
-h2 {
-  color:var(--green);
-  font-size:23px;
-  line-height:1.4;
-}
-
-h3 {
-  color:var(--green);
-  font-size:19px;
-  margin-bottom:7px;
-}
-
-p {
-  margin:8px 0;
-}
-
-.card {
-  background:white;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:15px;
-  margin:13px 0;
-}
-
-.card h3 {
-  margin-top:0;
-}
-
-.info {
-  background:var(--light);
-  border-left:4px solid var(--green2);
-  padding:12px;
-  border-radius:6px;
-  margin:15px 0;
-}
-
-.warning {
-  background:#fff8e8;
-  border-left:4px solid #d69e24;
-  padding:12px;
-  border-radius:6px;
-  margin:15px 0;
-}
-
-ul,ol {
-  padding-left:23px;
-}
-
-li {
-  margin:5px 0;
-}
-
-table {
-  width:100%;
-  border-collapse:collapse;
-  margin:12px 0;
-  background:white;
-  font-size:14px;
-}
-
-th,td {
-  border:1px solid var(--border);
-  padding:9px;
-  text-align:left;
-  vertical-align:top;
-}
-
-th {
-  background:#e8f5eb;
-  color:var(--green);
-}
-
-a {
-  color:#176b35;
-}
-
-footer {
-  background:var(--green);
-  color:white;
-  text-align:center;
-  padding:18px 10px;
-  margin-top:25px;
-  font-size:14px;
-}
-
-footer a {
-  color:white;
-  text-decoration:none;
-  margin:0 7px;
-}
-
-@media(max-width:600px) {
-  header h1 {
-    font-size:22px;
-  }
-
-  nav a {
-    display:inline-block;
-    margin:4px 6px;
-  }
-
-  .container {
-    padding:11px;
-  }
-
-  h2 {
-    font-size:21px;
-  }
-
-  h3 {
-    font-size:17px;
-  }
-
-  table {
-    font-size:12px;
-  }
-
-  th,td {
-    padding:7px;
-  }
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 
 <body>
-
-<header>
-  <h1>शेतकरी मित्र</h1>
-  <p>शेतकऱ्यांसाठी माहिती आणि मार्गदर्शन केंद्र</p>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
 
-<nav>
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">शासकीय योजना</a>
-  <a href="index.html#guide">शेती मार्गदर्शन</a>
-  <a href="about.html">आमच्याबद्दल</a>
-</nav>
+<div class="hero">
+  <div class="wrap">
+    <span class="tag">शेतकऱ्यांसाठी हवामान आधारित शेती मार्गदर्शन</span>
+    <h1>हवामान व शेती 🌦️</h1>
+    <p>पाऊस, तापमान, वारा आणि आर्द्रतेची माहिती समजून पेरणी, सिंचन, फवारणी, पीक संरक्षण व काढणीचे नियोजन कसे करावे याबद्दल सोपे मराठी मार्गदर्शन.</p>
+  </div>
+</div>
 
-<main class="container">
+<main class="wrap">
+<p class="breadcrumb"><a href="index.html">मुख्यपृष्ठ</a> › <a href="index.html#guide">शेती मार्गदर्शन</a> › हवामान व शेती</p>
 
-<h2>हवामान व शेती</h2>
+
+<h2>शेतीमध्ये हवामानाची माहिती का महत्त्वाची आहे?</h2>
 
 <p>
 शेती आणि हवामान यांचा जवळचा संबंध आहे. पाऊस, तापमान, वाऱ्याचा वेग, आर्द्रता आणि सूर्यप्रकाश या घटकांचा पिकांच्या वाढीवर परिणाम होतो. योग्य हवामानाची माहिती मिळाल्यास शेतकऱ्यांना पेरणी, सिंचन, खत व्यवस्थापन, फवारणी आणि काढणी यांचे नियोजन करणे सोपे जाते.
@@ -580,7 +491,81 @@ IMD कृषी हवामान सल्ला
 </section>
 
 <section class="card">
-<h3>16. वारंवार विचारले जाणारे प्रश्न (FAQ)</h3>
+<h3>16. हवामान अंदाजातील शक्यता आणि इशारे कसे समजावेत?</h3>
+<p>हवामान अॅप किंवा संकेतस्थळावर पावसाची शक्यता, पावसाचे प्रमाण, तापमान आणि इशारे वेगवेगळ्या स्वरूपात दाखवले जातात. हे आकडे संपूर्ण गावात सारखाच पाऊस पडेल याची हमी देत नाहीत. अंदाज हा ठराविक परिसर आणि कालावधीसाठी असतो.</p>
+<ul>
+<li><strong>पावसाची शक्यता:</strong> दिलेल्या परिसरात आणि कालावधीत पाऊस पडण्याची संभाव्यता दर्शवते; ती पावसाचे निश्चित प्रमाण सांगत नाही.</li>
+<li><strong>पर्जन्यमान:</strong> पाऊस किती पडू शकतो याचा अंदाज दर्शवतो. कमी वेळेत जोरदार पाऊस आणि दिवसभरात पसरून पडणारा पाऊस यांचा शेतीवरील परिणाम वेगळा असू शकतो.</li>
+<li><strong>कमाल-किमान तापमान:</strong> दिवसातील उष्णता आणि रात्रीची थंडी यांचा अंदाज घेण्यास मदत करते.</li>
+<li><strong>वाऱ्याचा वेग:</strong> फवारणी, पिके पडण्याचा धोका आणि बाष्पीभवन यांचे नियोजन करताना महत्त्वाचा असतो.</li>
+<li><strong>हवामान इशारा:</strong> IMD कडून दिलेला जिल्हा/परिसरनिहाय इशारा वाचून त्यातील वैधता कालावधी आणि सूचनांचे पालन करावे.</li>
+</ul>
+<div class="info"><strong>लक्षात ठेवा:</strong> एकाच अॅपवर अवलंबून राहू नका. IMD चा ताजा अंदाज, स्थानिक निरीक्षण, जमिनीतील ओलावा आणि कृषी हवामान सल्ला एकत्र पाहा.</div>
+</section>
+
+<section class="card">
+<h3>17. पिकाच्या अवस्थेनुसार हवामान नियोजन</h3>
+<p>हवामानाचा परिणाम पिकाच्या प्रत्येक अवस्थेत सारखा नसतो. म्हणून पेरणीपासून काढणीपर्यंत पिकाची अवस्था लक्षात घेऊन निर्णय घ्यावेत.</p>
+<div class="table-wrap">
+<table>
+<tr><th>पीक अवस्था</th><th>हवामानातील कोणती बाब पाहावी?</th><th>शेतकऱ्यांसाठी नियोजन</th></tr>
+<tr><td>पेरणीपूर्व तयारी</td><td>पावसाचा अंदाज, जमिनीतील ओलावा</td><td>पेरणीची घाई न करता स्थानिक कृषी शिफारस व जमिनीची स्थिती तपासा.</td></tr>
+<tr><td>उगवण व रोपावस्था</td><td>अतिवृष्टी, पाणी साचणे, उष्णता</td><td>निचरा व्यवस्थित ठेवा आणि उगवण कमी असल्यास कारण तपासून तज्ज्ञांचा सल्ला घ्या.</td></tr>
+<tr><td>वाढीची अवस्था</td><td>पावसातील खंड, तापमान, आर्द्रता</td><td>मातीचा ओलावा तपासून सिंचन व तण व्यवस्थापन ठरवा.</td></tr>
+<tr><td>फुलोरा व फळधारणा</td><td>उष्णतेची लाट, पावसाचा ताण, जोरदार वारा</td><td>पिकाची नियमित पाहणी करा. पाणी किंवा फवारणीचा निर्णय पीकनिहाय शिफारशीप्रमाणे घ्या.</td></tr>
+<tr><td>दाणे/शेंगा भरणे</td><td>पाण्याची उपलब्धता, तापमान, अतिवृष्टी</td><td>गरजेनुसार पाणी द्या आणि शेतात पाणी साचू देऊ नका.</td></tr>
+<tr><td>काढणी व साठवण</td><td>पाऊस, आर्द्रता, वादळी वारे</td><td>काढणीचे नियोजन करा आणि तयार माल कोरड्या, सुरक्षित ठिकाणी ठेवा.</td></tr>
+</table>
+</div>
+<p class="intro">वरील तक्ता सर्वसाधारण मार्गदर्शनासाठी आहे. प्रत्येक पिकाचा कालावधी, वाण, माती आणि स्थानिक हवामानानुसार कृती बदलू शकते.</p>
+</section>
+
+<section class="card">
+<h3>18. वीज, मेघगर्जना आणि वादळाच्या वेळी सुरक्षितता</h3>
+<p>मेघगर्जना किंवा विजेचा इशारा असल्यास शेतातील काम थांबवून सुरक्षित ठिकाणी जाणे महत्त्वाचे आहे. झाडाखाली, उघड्या शेतात किंवा पाण्याजवळ थांबणे धोकादायक ठरू शकते.</p>
+<ul>
+<li>मेघगर्जना ऐकू आल्यास शक्य तितक्या लवकर मजबूत इमारतीत किंवा बंद वाहनात आसरा घ्या.</li>
+<li>एकटे झाड, विजेचे खांब, धातूचे कुंपण, पाण्याचे स्रोत आणि मोकळे उंच भाग टाळा.</li>
+<li>वादळ सुरू असताना ट्रॅक्टर, कृषी यंत्रे किंवा उघड्या जागेतील काम थांबवा.</li>
+<li>जनावरांना सुरक्षित गोठ्यात हलवा; मात्र धोकादायक हवामानात स्वतःचा जीव धोक्यात घालू नका.</li>
+<li>अधिकृत हवामान इशारे आणि स्थानिक प्रशासनाच्या सूचनांचे पालन करा.</li>
+</ul>
+<div class="warning"><strong>सुरक्षितता प्रथम:</strong> विजेचा धोका असताना पिकांचे किंवा उपकरणांचे संरक्षण करण्यासाठी बाहेर जाण्यापेक्षा स्वतःची आणि कुटुंबाची सुरक्षितता महत्त्वाची आहे.</div>
+</section>
+
+<section class="card">
+<h3>19. हवामानामुळे पीक नुकसान झाल्यास नोंदी कशा ठेवाव्यात?</h3>
+<p>अतिवृष्टी, पूर, गारपीट, वादळ किंवा दुष्काळामुळे नुकसान झाल्यास पुढील कार्यवाहीसाठी अचूक नोंदी उपयोगी पडू शकतात. विमा दावा किंवा मदत मिळणे हे संबंधित योजनेच्या अटी, वेळमर्यादा आणि अधिकृत पडताळणीवर अवलंबून असते.</p>
+<ul>
+<li>नुकसान झालेल्या शेताचे दिनांकासह स्पष्ट फोटो किंवा व्हिडिओ घ्या.</li>
+<li>गाव, गट/सर्वे क्रमांक, पीक आणि अंदाजे बाधित क्षेत्राची नोंद ठेवा.</li>
+<li>हवामान घटनेची तारीख आणि नुकसान दिसून आलेली तारीख लिहून ठेवा.</li>
+<li>पीक विमा लागू असल्यास पॉलिसी/अर्जाची माहिती जवळ ठेवा आणि विमा कंपनी किंवा अधिकृत यंत्रणेने सांगितलेल्या मुदतीत सूचना द्या.</li>
+<li>तक्रार किंवा नुकसान नोंदवताना मिळालेला संदर्भ क्रमांक जतन करा.</li>
+<li>स्थानिक कृषी सहाय्यक, कृषी अधिकारी किंवा संबंधित अधिकृत कार्यालयाकडून पुढील प्रक्रिया समजून घ्या.</li>
+</ul>
+<div class="notice"><strong>महत्त्वाचे:</strong> नुकसान कळविण्याची पद्धत आणि अंतिम मुदत प्रत्येक विमा हंगाम/योजनेनुसार बदलू शकते. त्यामुळे जुन्या लेखातील मुदतीवर अवलंबून न राहता चालू हंगामाची अधिकृत सूचना तपासा.</div>
+</section>
+
+<section class="card">
+<h3>20. शेतासाठी साधी हवामान नोंदवही कशी ठेवावी?</h3>
+<p>दररोजची थोडक्यात नोंद ठेवल्यास अंदाज आणि प्रत्यक्ष परिस्थितीतील फरक समजतो. पुढील नियोजन करताना या नोंदी उपयोगी पडू शकतात.</p>
+<div class="table-wrap">
+<table>
+<tr><th>नोंद</th><th>काय लिहावे?</th></tr>
+<tr><td>दिनांक व गाव</td><td>नोंद केलेली तारीख, गाव आणि शेताचा भाग.</td></tr>
+<tr><td>हवामान अंदाज</td><td>पावसाची शक्यता, तापमान, वारा आणि अधिकृत इशारा.</td></tr>
+<tr><td>प्रत्यक्ष परिस्थिती</td><td>पाऊस पडला का, किती वेळ/किती प्रमाणात, तापमानाचा अनुभव.</td></tr>
+<tr><td>जमिनीतील ओलावा</td><td>कोरडी, पुरेशी ओलसर किंवा जास्त ओलसर अशी साधी नोंद.</td></tr>
+<tr><td>शेतीतील काम</td><td>पेरणी, सिंचन, फवारणी, निंदणी किंवा काढणी यापैकी केलेले काम.</td></tr>
+<tr><td>पिकाची स्थिती</td><td>पीक अवस्था, दिसलेली लक्षणे किंवा नुकसान.</td></tr>
+</table>
+</div>
+<p>ही नोंद वहीत, मोबाईल नोट्समध्ये किंवा साध्या स्प्रेडशीटमध्ये ठेवता येते. अंदाज आणि प्रत्यक्ष परिस्थितीची तुलना करताना एकाच दिवसाऐवजी काही दिवसांचा कल पाहावा.</p>
+</section>
+
+<section class="card">
+<h3>21. वारंवार विचारले जाणारे प्रश्न (FAQ)</h3>
 
 <h3>1. हवामान अंदाज शेतकऱ्यांसाठी का महत्त्वाचा आहे?</h3>
 <p>
@@ -616,6 +601,17 @@ IMD कृषी हवामान सल्ला
 <p>
 नुकसान झालेल्या पिकांचे फोटो, तारीख आणि इतर नोंदी ठेवाव्यात. स्थानिक कृषी अधिकारी आणि संबंधित अधिकृत विभागाशी संपर्क साधावा.
 </p>
+
+<h3>8. पावसाची शक्यता म्हणजे निश्चित पाऊस पडणार का?</h3>
+<p>नाही. पावसाची शक्यता ही संभाव्यता दर्शवते. प्रत्यक्ष पाऊस परिसरानुसार बदलू शकतो. स्थानिक अंदाज आणि अद्ययावत इशारे तपासावेत.</p>
+<h3>9. हवामान अंदाज किती वेळाने तपासावा?</h3>
+<p>शेतीतील महत्त्वाचे काम ठरवण्यापूर्वी ताजा अंदाज तपासा. वादळ, अतिवृष्टी किंवा उष्णतेचा इशारा असल्यास अधिकृत अपडेट नियमित पाहा.</p>
+<h3>10. मोबाईलवरील हवामान अॅपमधील माहिती पुरेशी आहे का?</h3>
+<p>अॅप प्राथमिक माहिती देऊ शकते; परंतु गावनिहाय अचूकता वेगळी असू शकते. IMD आणि कृषी हवामान सल्ला यांच्याशी माहिती पडताळा.</p>
+<h3>11. हवामान खराब असताना फवारणी करावी का?</h3>
+<p>जोरदार वारा, पावसाची शक्यता किंवा प्रतिकूल तापमानात फवारणी टाळण्याबाबत उत्पादनाचे लेबल आणि अधिकृत कृषी शिफारस पाळा. कोणतेही औषध स्वतःहून मिसळू नका.</p>
+<h3>12. पीक नुकसान झाल्यास फोटो काढणे का आवश्यक आहे?</h3>
+<p>दिनांकासह फोटो आणि शेताची नोंद नुकसान समजावून सांगण्यास मदत करू शकते. मात्र फोटो म्हणजे विमा दावा मंजूर होण्याची हमी नाही; अधिकृत प्रक्रिया पूर्ण करावी.</p>
 </section>
 
 <div class="info">
@@ -625,12 +621,36 @@ IMD कृषी हवामान सल्ला
 </main>
 
 <footer>
-  <p>© 2026 शेतकरी मित्र | शेतकऱ्यांसाठी माहिती आणि मार्गदर्शन</p>
-  <a href="about.html">आमच्याबद्दल</a> |
-  <a href="contact.html">संपर्क</a> |
-  <a href="privacy.html">गोपनीयता धोरण</a> |
-  <a href="disclaimer.html">अस्वीकरण</a>
+  <div class="wrap foot">
+    <div>
+      <strong>🌱 शेतकरी मित्र</strong>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <small>© 2026 Shetkari Mitra. सर्व हक्क राखीव.</small>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">गोपनीयता धोरण</a>
+      <a href="disclaimer.html">अस्वीकरण</a>
+      <a href="index.html">मुख्यपृष्ठ</a>
+    </div>
+  </div>
 </footer>
-
+<script>
+const menuButton = document.querySelector('.menu-toggle');
+const mainNav = document.querySelector('#mainNav');
+if (menuButton && mainNav) {
+  menuButton.addEventListener('click', () => {
+    const isOpen = mainNav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+  });
+  mainNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      mainNav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+    });
+  });
+}
+</script>
 </body>
 </html>
