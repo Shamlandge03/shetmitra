@@ -22,258 +22,46 @@
   <meta name="theme-color" content="#14532d">
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      font-family: Arial, "Noto Sans Devanagari", sans-serif;
-      background: #f4f8f4;
-      color: #26332a;
-      line-height: 1.8;
-      font-size: 16px;
-    }
-
-    a {
-      color: #176b37;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .header {
-      background: linear-gradient(135deg, #14532d, #237b42);
-      color: white;
-      padding: 25px 15px;
-      text-align: center;
-    }
-
-    .brand {
-      font-size: 27px;
-      font-weight: 800;
-      color: #fff;
-      letter-spacing: .3px;
-    }
-
-    .header p {
-      font-size: 14px;
-      margin-top: 5px;
-      color: #e5f5e9;
-    }
-
-    .nav {
-      background: #fff;
-      padding: 11px 10px;
-      text-align: center;
-      border-bottom: 1px solid #e1e9e2;
-    }
-
-    .nav a {
-      display: inline-block;
-      margin: 3px 9px;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .container {
-      width: 92%;
-      max-width: 900px;
-      margin: 22px auto;
-    }
-
-    .breadcrumb {
-      font-size: 13px;
-      margin-bottom: 15px;
-      color: #66756a;
-    }
-
-    .page-title {
-      background: linear-gradient(135deg, #14532d, #237b42);
-      color: #fff;
-      border-radius: 13px;
-      padding: 23px 18px;
-      margin-bottom: 18px;
-    }
-
-    .page-title h1 {
-      font-size: 25px;
-      line-height: 1.5;
-      margin-bottom: 7px;
-      color: #fff;
-    }
-
-    .page-title p {
-      color: #eaf7ed;
-      font-size: 14px;
-    }
-
-    .updated {
-      font-size: 12px;
-      color: #e5f5e9;
-      margin-top: 8px;
-    }
-
-    .card {
-      background: #fff;
-      padding: 21px;
-      margin-bottom: 17px;
-      border-radius: 12px;
-      border: 1px solid #e3ebe4;
-      box-shadow: 0 3px 12px rgba(0,0,0,.035);
-    }
-
-    .card h2 {
-      color: #14532d;
-      font-size: 21px;
-      margin-bottom: 12px;
-      border-left: 4px solid #2c914d;
-      padding-left: 11px;
-      line-height: 1.5;
-    }
-
-    .card h3 {
-      font-size: 17px;
-      color: #216b39;
-      margin: 15px 0 7px;
-    }
-
-    .card p {
-      margin-bottom: 10px;
-    }
-
-    .card ul, .card ol {
-      padding-left: 23px;
-      margin: 8px 0 12px;
-    }
-
-    .card li {
-      margin-bottom: 7px;
-    }
-
-    .notice {
-      background: #fff8df;
-      border-left: 5px solid #e2b638;
-      padding: 15px;
-      border-radius: 8px;
-      margin: 15px 0;
-      color: #57491c;
-    }
-
-    .info {
-      background: #edf7ef;
-      border-left: 5px solid #2b914d;
-      padding: 14px;
-      border-radius: 8px;
-      margin: 13px 0;
-    }
-
-    .btn {
-      display: inline-block;
-      background: #176b37;
-      color: #fff;
-      padding: 11px 17px;
-      margin: 7px 5px 5px 0;
-      border-radius: 7px;
-      font-weight: 700;
-      font-size: 14px;
-      text-align: center;
-    }
-
-    .btn:hover {
-      background: #104c28;
-      color: white;
-      text-decoration: none;
-    }
-
-    .steps {
-      counter-reset: step;
-      list-style: none;
-      padding-left: 0 !important;
-    }
-
-    .steps li {
-      counter-increment: step;
-      position: relative;
-      padding: 5px 5px 10px 43px;
-      min-height: 42px;
-    }
-
-    .steps li::before {
-      content: counter(step);
-      position: absolute;
-      left: 0;
-      top: 3px;
-      background: #176b37;
-      color: #fff;
-      border-radius: 50%;
-      width: 29px;
-      height: 29px;
-      line-height: 29px;
-      text-align: center;
-      font-weight: bold;
-    }
-
-    .faq-item {
-      padding: 12px 0;
-      border-bottom: 1px solid #e5eae5;
-    }
-
-    .faq-item:last-child {
-      border-bottom: none;
-    }
-
-    .faq-item h3 {
-      margin-top: 0;
-    }
-
-    .footer {
-      background: #123e25;
-      color: #eaf5ec;
-      padding: 23px 15px;
-      text-align: center;
-      font-size: 13px;
-      margin-top: 30px;
-    }
-
-    .footer a {
-      color: #fff;
-    }
-
-    @media(max-width:600px) {
-      body {
-        font-size: 15px;
-      }
-
-      .brand {
-        font-size: 24px;
-      }
-
-      .page-title h1 {
-        font-size: 21px;
-      }
-
-      .card {
-        padding: 16px;
-      }
-
-      .card h2 {
-        font-size: 19px;
-      }
-
-      .container {
-        width: 94%;
-      }
-
-      .btn {
-        display: block;
-        margin: 9px 0;
-      }
-    }
-  </style>
+:root{--green:#14532d;--green2:#237b42;--bg:#f5faf5;--text:#24352a;--muted:#66736a;--border:#dce8df;--gold:#f4ce70}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:18px}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
+a{color:var(--green2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap,.container{width:min(1000px,92%);margin-left:auto;margin-right:auto}
+.site-header{background:var(--green);color:#fff;box-shadow:0 3px 14px #123d2220;position:relative;z-index:10}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small{font-size:11px;font-weight:500;color:#e2f2e5}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.nav{display:flex;align-items:center;gap:8px}
+.nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 10px;border-radius:8px}
+.nav a:hover,.nav a:focus{background:#ffffff20}
+.menu-toggle{display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+main{padding:18px 0 38px}
+.breadcrumb{font-size:13px;margin:4px 0 13px;color:var(--muted)}
+.page-title{background:linear-gradient(120deg,#104323,#237b42 68%,#398b50);color:#fff;border-radius:14px;padding:clamp(22px,4vw,34px);margin:10px 0 18px}
+.page-title h1{font-size:clamp(23px,4vw,32px);line-height:1.35;margin:0 0 8px;color:#fff}
+.page-title p{color:#e5f4e8;font-size:14px;margin:0}
+.updated{font-size:12px;color:#e5f4e8;margin-top:9px}
+.card{background:#fff;border:1px solid var(--border);border-radius:13px;padding:17px;margin:13px 0;box-shadow:0 3px 12px #153e2008}
+.card h2{color:var(--green);margin:0 0 10px;font-size:clamp(18px,3vw,21px);line-height:1.45;border-left:4px solid #2c914d;padding-left:11px}
+.card h3{font-size:16px;color:var(--green2);margin:14px 0 6px;line-height:1.45}
+.card p{margin:0 0 10px}.card p:last-child{margin-bottom:0}
+.card ul,.card ol{padding-left:23px;margin:8px 0 12px}.card li{margin-bottom:6px}
+.notice{background:#fff8e6;border:1px solid #f0d99b;border-left:4px solid #d49b20;border-radius:11px;padding:12px 14px;margin:13px 0;font-size:14px;color:#57491c}
+.info{background:#eff8f0;border:1px solid #cfe4d3;border-left:4px solid #2b914d;border-radius:10px;padding:13px;margin:13px 0}
+.btn{display:inline-block;background:var(--green2);color:#fff!important;padding:10px 15px;margin:7px 6px 5px 0;border-radius:9px;font-weight:750;font-size:13px;text-align:center}
+.btn:hover{background:#104c28;text-decoration:none}
+.steps{counter-reset:step;list-style:none;padding-left:0!important}
+.steps li{counter-increment:step;position:relative;padding:4px 4px 9px 40px;min-height:38px}
+.steps li:before{content:counter(step);position:absolute;left:0;top:2px;background:var(--green2);color:#fff;border-radius:50%;width:27px;height:27px;line-height:27px;text-align:center;font-weight:700;font-size:13px}
+.faq-item{padding:10px 0;border-bottom:1px solid #e5eae5}.faq-item:last-child{border-bottom:0}
+.footer{background:#103d23;color:#e4f2e7;padding:22px 0;font-size:13px;margin-top:24px}
+.footer a{color:#fff}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footlinks{display:flex;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.top{min-height:68px}.menu-toggle{display:inline-flex;align-items:center;gap:7px}.nav{display:none;position:absolute;z-index:20;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}.nav.open{display:flex}.nav a{padding:11px 12px;font-size:14px}.site-header{position:relative}}
+@media(max-width:480px){.wrap,.container{width:92%}.brand{font-size:17px}.logo{width:40px;height:40px}.page-title{border-radius:12px;padding:21px 16px}.page-title h1{font-size:22px}.card{padding:13px;border-radius:11px}.card h2{font-size:18px}.card p,.card li{font-size:14px}.notice{font-size:13px}.btn{display:block;margin:9px 0}.foot{display:block}.footlinks{margin-top:12px;gap:10px 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 
   <script type="application/ld+json">
   {
@@ -298,19 +86,23 @@
 
 <body>
 
-<header class="header">
-  <div class="brand">🌱 शेतकरी मित्र | Shetmitra</div>
-  <p>शेतकऱ्यांसाठी सरकारी योजना आणि शेतीविषयक माहिती केंद्र</p>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
 
-<nav class="nav">
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">शासकीय योजना</a>
-  <a href="about.html">आमच्याबद्दल</a>
-  <a href="contact.html">संपर्क</a>
-</nav>
-
-<main class="container">
+<main class="wrap">
 
   <div class="breadcrumb">
     <a href="index.html">मुख्यपृष्ठ</a> › Farmer ID
@@ -319,7 +111,7 @@
   <section class="page-title">
     <h1>Farmer ID महाराष्ट्र 2026 – शेतकरी ओळखपत्राची संपूर्ण माहिती</h1>
     <p>AgriStack Farmer ID नोंदणी, फायदे, आवश्यक कागदपत्रे, ऑनलाइन प्रक्रिया आणि स्टेटस तपासणी.</p>
-    <div class="updated">माहिती: डिसेंबर 2026</div>
+    <div class="updated">माहिती अद्ययावत: 26 डिसेंबर 2026</div>
   </section>
 
   <section class="card">
@@ -360,8 +152,8 @@
     </ul>
 
     <div class="notice">
-      <strong>महत्त्वाची सूचना:</strong> कृषी विभागाच्या योजनांसाठी Farmer ID
-      15 एप्रिल 2025 पासून अनिवार्य करण्यात आल्याचा शासन निर्णय आहे.
+      <strong>महत्त्वाची सूचना:</strong> महाराष्ट्र शासनाच्या 11 एप्रिल 2025 च्या शासन निर्णयानुसार कृषी विभागाच्या योजनांचा लाभ घेण्यासाठी Farmer ID
+      15 एप्रिल 2025 पासून अनिवार्य करण्यात आला आहे.
       मात्र प्रत्येक योजनेची पात्रता, कागदपत्रे आणि मंजुरीचे नियम स्वतंत्र असतात.
     </div>
   </section>
@@ -515,6 +307,77 @@
   </section>
 
   <section class="card">
+    <h2>Farmer ID आणि Aadhaar Card यामधील फरक</h2>
+    <p><strong>Aadhaar Card</strong> हे व्यक्तीची ओळख आणि पत्ता पडताळण्यासाठी वापरले जाणारे ओळखपत्र आहे. <strong>Farmer ID</strong> ही AgriStack अंतर्गत शेतकरी आणि त्याच्याशी संबंधित शेती-जमिनीची माहिती जोडणारी डिजिटल शेतकरी ओळख आहे.</p>
+    <ul>
+      <li>आधार क्रमांकाचा उपयोग नोंदणीदरम्यान ओळख पडताळणीसाठी होऊ शकतो.</li>
+      <li>Farmer ID चा उपयोग कृषी विभागाच्या डिजिटल सेवा आणि योजनांच्या प्रक्रियेत शेतकऱ्याची ओळख पटवण्यासाठी होतो.</li>
+      <li>Farmer ID मिळाल्याने अनुदान आपोआप मंजूर होत नाही; प्रत्येक योजनेचे स्वतंत्र नियम लागू असतात.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>जमिनीची माहिती चुकीची असल्यास काय करावे?</h2>
+    <p>Farmer Registry मध्ये नाव, गाव, गट किंवा सर्वे नंबर अथवा जमिनीचा तपशील चुकीचा दिसत असल्यास घाईने चुकीची माहिती सबमिट करू नका. प्रथम 7/12 आणि 8-अ उताऱ्यावरील नोंदी तपासा.</p>
+    <ol class="steps">
+      <li>तुमच्या जमिनीचा अद्ययावत 7/12 आणि 8-अ उतारा तपासा.</li>
+      <li>महसूल अभिलेखातच चूक असल्यास तलाठी किंवा संबंधित महसूल कार्यालयात दुरुस्तीची प्रक्रिया विचारा.</li>
+      <li>महसूल नोंदी बरोबर असूनही Farmer Registry मध्ये माहिती दिसत नसेल, तर अधिकृत पोर्टलवरील उपलब्ध दुरुस्ती/Update Farmer Request पर्याय किंवा CSC केंद्राची मदत घ्या.</li>
+      <li>तक्रार किंवा अर्जाचा संदर्भ क्रमांक जतन करा आणि स्थिती तपासत राहा.</li>
+    </ol>
+    <div class="notice"><strong>लक्षात ठेवा:</strong> दुसऱ्या व्यक्तीची जमीन स्वतःच्या नोंदणीशी जोडू नका. जमीनमालकी किंवा वारस नोंदींबाबत वाद असल्यास आधी संबंधित महसूल कार्यालयाकडून नोंदी स्पष्ट करून घ्या.</div>
+  </section>
+
+  <section class="card">
+    <h2>संयुक्त कुटुंब किंवा एकापेक्षा जास्त गावांतील जमीन असल्यास</h2>
+    <p>एकाच सर्वे/गट क्रमांकात अनेक सहमालक असू शकतात. अशा वेळी 7/12 वरील नावे, हिस्से आणि महसूल नोंदी तपासून प्रत्येक व्यक्तीची नोंद अधिकृत प्रणालीत योग्य प्रकारे होत आहे का हे CSC किंवा संबंधित महसूल/कृषी कार्यालयाकडून समजून घ्या.</p>
+    <p>एका शेतकऱ्याची जमीन वेगवेगळ्या गावांत असल्यास MahaDBT पोर्टलवरील सूचनेनुसार पहिल्या गावात तयार झालेल्या Farmer ID शी इतर गावांतील जमीन जोडण्याची प्रक्रिया करता येते. प्रत्येक गावातील जमीन जोडली आहे का याची खात्री करा.</p>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID मंजूर झाल्यानंतर काय तपासावे?</h2>
+    <ul>
+      <li>तुमचा Farmer ID आणि नोंदणीची पावती सुरक्षित ठेवा.</li>
+      <li>नाव, गाव, जमीन आणि सर्वे/गट क्रमांकाची माहिती तपासा.</li>
+      <li>एकापेक्षा अधिक गावांत जमीन असल्यास सर्व संबंधित जमीन नोंदी जोडल्या आहेत का ते पाहा.</li>
+      <li>MahaDBT वर लॉगिन करून प्रोफाइलमधील माहिती तपासा.</li>
+      <li>योजनेसाठी अर्ज करताना त्या योजनेची पात्रता, कागदपत्रे, अर्जाची मुदत आणि निवड प्रक्रिया स्वतंत्रपणे वाचा.</li>
+    </ul>
+    <div class="info">Farmer ID हा शेतकऱ्याचा डिजिटल ओळख क्रमांक आहे. तो पीक विमा, अनुदान, कर्ज किंवा कोणत्याही आर्थिक लाभाची हमी देत नाही.</div>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID नोंदणी करताना टाळावयाच्या चुका</h2>
+    <ul>
+      <li>आधारवरील नाव आणि उपलब्ध जमीन नोंदीतील नाव न तपासता अर्ज सबमिट करणे.</li>
+      <li>चुकीचा गाव, तालुका किंवा सर्वे/गट क्रमांक निवडणे.</li>
+      <li>एकापेक्षा अधिक गावांतील जमीन Farmer ID शी जोडायची राहून जाणे.</li>
+      <li>नोंदणी क्रमांक किंवा पावती जतन न करणे.</li>
+      <li>Farmer ID तयार झाला म्हणजे प्रत्येक योजनेचा लाभ मिळेल असे समजणे.</li>
+      <li>OTP, आधार तपशील किंवा पासवर्ड अनोळखी व्यक्तीला सांगणे.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>OTP येत नसेल किंवा Farmer ID Approved नसेल तर?</h2>
+    <p>MahaDBT च्या लॉगिन सूचनेनुसार काही परिस्थितींमध्ये OTP मिळण्यासाठी Farmer ID ची स्थिती Approved असणे आवश्यक असते. त्यामुळे OTP येत नसल्यास केवळ मोबाईल नेटवर्क तपासून थांबू नका; आधी अधिकृत Farmer Registry पोर्टलवर नोंदणीची स्थिती तपासा.</p>
+    <ol>
+      <li>Enrollment ID किंवा Farmer ID वापरून अधिकृत Status पेजवर स्थिती तपासा.</li>
+      <li>स्थिती प्रलंबित असल्यास पोर्टलवरील सूचनेनुसार पुढील पडताळणी पूर्ण करा.</li>
+      <li>माहितीमध्ये त्रुटी असल्यास CSC किंवा संबंधित स्थानिक महसूल/कृषी कार्यालयाकडून मार्गदर्शन घ्या.</li>
+    </ol>
+    <a class="btn" href="https://mhfr.agristack.gov.in/farmer-registry-mh/#/checkEnrolmentStatus" target="_blank" rel="noopener noreferrer">नोंदणीची स्थिती तपासा →</a>
+  </section>
+
+  <section class="card">
+    <h2>Farmer ID साठी मदत कुठे मिळेल?</h2>
+    <p>स्वयं-नोंदणी करताना अडचण आल्यास जवळच्या CSC/नागरी सुविधा केंद्रात मदत मागू शकता. महाराष्ट्र शासनाच्या जिल्हा प्रशासनाच्या AgriStack माहिती पानावर महाराष्ट्रासाठी खालील हेल्पडेस्क क्रमांक दिलेला आहे:</p>
+    <div class="info"><strong>महाराष्ट्र AgriStack हेल्पडेस्क:</strong> <a href="tel:02025712712">020-25712712</a><br><small>फोन करण्यापूर्वी क्रमांक अधिकृत सरकारी पानावर पुन्हा तपासा.</small></div>
+    <a class="btn" href="https://nanded.gov.in/en/service/agri-stack/" target="_blank" rel="noopener noreferrer">शासकीय AgriStack माहिती पान →</a>
+    <p>तुमचा जिल्हा किंवा तालुका नमूद करून स्थानिक कृषी कार्यालय/CSC कडूनही मार्गदर्शन घ्या. कोणालाही OTP किंवा पासवर्ड देऊ नका.</p>
+  </section>
+
+  <section class="card">
     <h2>Farmer ID विषयी वारंवार विचारले जाणारे प्रश्न (FAQ)</h2>
 
     <div class="faq-item">
@@ -579,6 +442,22 @@
         अधिकृत पोर्टलवर उपलब्ध असलेली डिजिटल माहिती आणि पावती सुरक्षित ठेवा.
       </p>
     </div>
+    <div class="faq-item">
+      <h3>9. Farmer ID मंजूर झाला आहे की नाही हे कसे कळेल?</h3>
+      <p>अधिकृत Farmer Registry पोर्टलवरील Check Enrolment Status सुविधेत Enrollment ID किंवा Farmer ID वापरून उपलब्ध स्थिती तपासा.</p>
+    </div>
+    <div class="faq-item">
+      <h3>10. Farmer ID मध्ये जमीन जोडली नसेल तर काय करावे?</h3>
+      <p>अधिकृत पोर्टलवरील उपलब्ध पर्याय तपासा आणि CSC किंवा संबंधित महसूल/कृषी कार्यालयाची मदत घ्या. जमीन नोंदीतील त्रुटी असल्यास प्रथम त्या दुरुस्त करण्याची प्रक्रिया विचारा.</p>
+    </div>
+    <div class="faq-item">
+      <h3>11. Farmer ID साठी ऑनलाइन नोंदणी करताना OTP कोणाला सांगावा का?</h3>
+      <p>नाही. OTP कोणालाही सांगू नका. तो फक्त अधिकृत पोर्टलवरील पडताळणीसाठी स्वतः वापरा.</p>
+    </div>
+    <div class="faq-item">
+      <h3>12. Farmer ID मिळाल्यावर MahaDBT अनुदान नक्की मिळते का?</h3>
+      <p>नाही. Farmer ID हा ओळख क्रमांक आहे. अनुदानासाठी संबंधित योजनेची पात्रता, अर्ज, कागदपत्रे, उपलब्ध निधी आणि मंजुरीची प्रक्रिया लागू राहते.</p>
+    </div>
   </section>
 
   <section class="card">
@@ -600,6 +479,16 @@
       <li>
         <a href="https://mahadbt.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">
           MahaDBT अधिकृत वेबसाइट
+        </a>
+      </li>
+      <li>
+        <a href="https://gr.maharashtra.gov.in/Site/Upload/Government%20Resolutions/Marathi/202504111717362601.pdf" target="_blank" rel="noopener noreferrer">
+          Farmer ID अनिवार्यतेबाबत महाराष्ट्र शासन निर्णय (11 एप्रिल 2025)
+        </a>
+      </li>
+      <li>
+        <a href="https://nanded.gov.in/en/service/agri-stack/" target="_blank" rel="noopener noreferrer">
+          महाराष्ट्र AgriStack हेल्पडेस्क व अधिकृत माहिती
         </a>
       </li>
       <li>
@@ -628,6 +517,8 @@
 
       सरकारी नियम, पात्रता आणि अर्ज प्रक्रियेत बदल होऊ शकतात.
       अर्ज करण्यापूर्वी संबंधित सरकारी पोर्टलवरील नवीनतम माहिती तपासा.
+      <br><br>
+      या लेखातील महत्त्वाची माहिती महाराष्ट्र शासनाच्या शासन निर्णय, MahaDBT Farmer Portal आणि महाराष्ट्र शासनाच्या AgriStack माहिती पानाच्या आधारे तपासली आहे. पोर्टलवरील प्रक्रिया बदलू शकते.
     </div>
   </section>
 
@@ -641,16 +532,34 @@
 </main>
 
 <footer class="footer">
-  <p><strong>🌱 Shetmitra – शेतकऱ्यांसाठी माहिती केंद्र</strong></p>
-  <p>शेती, शासकीय योजना आणि शेतकरी मार्गदर्शन</p>
-  <p style="margin-top:10px;">
-    <a href="about.html">आमच्याबद्दल</a> |
-    <a href="privacy.html">Privacy Policy</a> |
-    <a href="disclaimer.html">Disclaimer</a> |
-    <a href="contact.html">संपर्क</a>
-  </p>
-  <p style="margin-top:12px;">© 2026 Shetmitra. All Rights Reserved.</p>
+  <div class="wrap foot">
+    <div>
+      <p><strong>🌱 शेतकरी मित्र</strong></p>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <p style="margin-top:10px">© 2026 Shetkari Mitra. All rights reserved.</p>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+  </div>
 </footer>
+<script>
+const menuButton=document.querySelector('.menu-toggle');
+const mainNav=document.querySelector('#mainNav');
+if(menuButton&&mainNav){
+  menuButton.addEventListener('click',()=>{
+    const isOpen=mainNav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded',String(isOpen));
+  });
+  mainNav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+    mainNav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded','false');
+  }));
+}
+</script>
 
 </body>
 </html>
