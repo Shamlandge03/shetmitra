@@ -2,151 +2,284 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Disclaimer | शेतकरी मित्र</title>
-<meta name="description" content="शेतकरी मित्र वेबसाइटवरील माहितीबाबत अस्वीकरण आणि महत्त्वाच्या सूचना.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-body{
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f2f7f1;
-  color:#222;
-  line-height:1.8;
-}
-header{
-  background:#16743b;
-  color:white;
-  text-align:center;
-  padding:22px 12px;
-}
-header h1{margin:0 0 8px;}
-.container{
-  max-width:850px;
-  margin:20px auto;
-  padding:15px;
-}
-.card{
-  background:white;
-  padding:22px;
-  border-radius:12px;
-  box-shadow:0 2px 10px rgba(0,0,0,.08);
-}
-h2{
-  color:#16743b;
-}
-.notice{
-  background:#fff0f0;
-  border:1px solid #dc2626;
-  color:#b91c1c;
-  padding:15px;
-  border-radius:10px;
-}
-.links{
-  text-align:center;
-  margin-top:25px;
-}
-.links a{
-  color:#16743b;
-  text-decoration:none;
-  margin:5px;
-}
-</style>
+  <title>अस्वीकरण (Disclaimer) | शेतकरी मित्र</title>
+  <meta name="description" content="शेतकरी मित्र वेबसाइटवरील शेतीविषयक माहिती, सरकारी योजना, माहितीची अचूकता आणि वाचकांची जबाबदारी याबाबत अस्वीकरण.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://shetmitra.in/disclaimer.html">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, "Noto Sans Devanagari", sans-serif;
+      background: #f5f8f5;
+      color: #26352b;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #14532d;
+      color: #fff;
+      padding: 16px 15px;
+    }
+
+    .header-inner {
+      max-width: 1050px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 23px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 28px auto;
+      padding: 0 15px;
+    }
+
+    .content {
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #e1e9e2;
+      box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+    }
+
+    h1 {
+      color: #14532d;
+      font-size: 27px;
+      margin-bottom: 18px;
+      line-height: 1.5;
+    }
+
+    h2 {
+      color: #14532d;
+      font-size: 18px;
+      margin: 22px 0 7px;
+    }
+
+    p {
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .notice {
+      background: #f0f7f0;
+      border-left: 4px solid #237b42;
+      padding: 13px 15px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+
+    .notice strong {
+      color: #14532d;
+    }
+
+    .contact-link {
+      color: #176b37;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .contact-link:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: #14532d;
+      color: #fff;
+      text-align: center;
+      padding: 20px 12px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 7px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav {
+        gap: 12px;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+
+      main {
+        margin: 18px auto;
+      }
+
+      .content {
+        padding: 18px 15px;
+      }
+
+      h1 {
+        font-size: 23px;
+      }
+
+      h2 {
+        font-size: 17px;
+      }
+
+      p {
+        font-size: 14px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-<h1>शेतकरी मित्र</h1>
-<p>अस्वीकरण (Disclaimer)</p>
+  <div class="header-inner">
+    <a class="logo" href="index.html">शेतकरी मित्र</a>
+
+    <nav>
+      <a href="index.html">मुख्यपृष्ठ</a>
+      <a href="index.html#yojana">शासकीय योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+    </nav>
+  </div>
 </header>
 
-<div class="container">
-<div class="card">
+<main>
+  <article class="content">
 
-<div class="notice">
-<strong>⚠️ महत्त्वाची सूचना:</strong><br>
-शेतकरी मित्र ही स्वतंत्र माहितीपर वेबसाइट आहे.
-ही कोणत्याही सरकारी विभागाची, मंत्रालयाची किंवा सरकारी संस्थेची अधिकृत वेबसाइट नाही.
-</div>
+    <h1>अस्वीकरण (Disclaimer)</h1>
 
-<h2>1. वेबसाइटचा उद्देश</h2>
-<p>
-शेतकरी मित्र वेबसाइटचा उद्देश शेतकरी बांधवांना शेती,
-शासकीय योजना, कृषीविषयक माहिती, अनुदान,
-पशुसंवर्धन आणि इतर संबंधित विषयांची माहिती
-मराठी भाषेत उपलब्ध करून देणे हा आहे.
-</p>
+    <div class="notice">
+      <strong>⚠️ महत्त्वाची सूचना:</strong>
+      <p>
+        शेतकरी मित्र ही स्वतंत्र माहितीपर वेबसाइट आहे.
+        ही कोणत्याही सरकारी विभागाची, मंत्रालयाची किंवा
+        सरकारी संस्थेची अधिकृत वेबसाइट नाही.
+      </p>
+    </div>
 
-<h2>2. माहितीची अचूकता</h2>
-<p>
-या वेबसाइटवर उपलब्ध करून दिलेली माहिती विविध अधिकृत
-शासकीय वेबसाइट, सार्वजनिक स्रोत आणि संबंधित माहितीच्या
-आधारे प्रकाशित केली जाते. माहिती अचूक आणि अद्ययावत
-ठेवण्याचा प्रयत्न केला जातो; मात्र प्रत्येक माहितीची
-अचूकता, पूर्णता किंवा अद्ययावत स्थितीची हमी देता येत नाही.
-</p>
+    <h2>1. वेबसाइटचा उद्देश</h2>
+    <p>
+      शेतकरी मित्र वेबसाइटचा उद्देश शेतकरी बांधवांना शेती,
+      शासकीय योजना, कृषीविषयक माहिती, अनुदान,
+      पशुसंवर्धन आणि इतर संबंधित विषयांची माहिती
+      मराठी भाषेत उपलब्ध करून देणे हा आहे.
+    </p>
 
-<h2>3. सरकारी योजनांविषयी माहिती</h2>
-<p>
-सरकारी योजनांचे नियम, पात्रता, आवश्यक कागदपत्रे,
-अर्जाची प्रक्रिया, अनुदान आणि अंतिम तारखा यामध्ये
-सरकारकडून बदल होऊ शकतात. त्यामुळे कोणत्याही
-योजनेसाठी अर्ज करण्यापूर्वी संबंधित अधिकृत सरकारी
-वेबसाइट किंवा कार्यालयातून माहिती तपासावी.
-</p>
+    <h2>2. माहितीची अचूकता</h2>
+    <p>
+      या वेबसाइटवर उपलब्ध करून दिलेली माहिती विविध अधिकृत
+      शासकीय वेबसाइट, सार्वजनिक स्रोत आणि संबंधित माहितीच्या
+      आधारे प्रकाशित केली जाते. माहिती अचूक आणि अद्ययावत
+      ठेवण्याचा प्रयत्न केला जातो; मात्र प्रत्येक माहितीची
+      अचूकता, पूर्णता किंवा अद्ययावत स्थितीची हमी देता येत नाही.
+    </p>
 
-<h2>4. आर्थिक आणि वैयक्तिक निर्णय</h2>
-<p>
-या वेबसाइटवरील माहितीच्या आधारे घेतलेल्या कोणत्याही
-आर्थिक, कृषी किंवा वैयक्तिक निर्णयाची जबाबदारी
-वाचकाची स्वतःची असेल. आवश्यक असल्यास संबंधित
-तज्ज्ञांचा सल्ला घ्यावा.
-</p>
+    <h2>3. सरकारी योजनांविषयी माहिती</h2>
+    <p>
+      सरकारी योजनांचे नियम, पात्रता, आवश्यक कागदपत्रे,
+      अर्जाची प्रक्रिया, अनुदान आणि अंतिम तारखा यामध्ये
+      सरकारकडून बदल होऊ शकतात. त्यामुळे कोणत्याही
+      योजनेसाठी अर्ज करण्यापूर्वी संबंधित अधिकृत सरकारी
+      वेबसाइट किंवा कार्यालयातून माहिती तपासावी.
+    </p>
 
-<h2>5. बाह्य वेबसाइट्स</h2>
-<p>
-या वेबसाइटवर इतर वेबसाइट्सच्या लिंक उपलब्ध असू शकतात.
-त्या बाह्य वेबसाइटवरील माहिती, सेवा, नियम किंवा
-सामग्रीवर शेतकरी मित्र वेबसाइटचे नियंत्रण नाही.
-बाह्य वेबसाइटचा वापर वाचकाने स्वतःच्या जबाबदारीवर करावा.
-</p>
+    <h2>4. आर्थिक आणि वैयक्तिक निर्णय</h2>
+    <p>
+      या वेबसाइटवरील माहितीच्या आधारे घेतलेल्या कोणत्याही
+      आर्थिक, कृषी किंवा वैयक्तिक निर्णयाची जबाबदारी
+      वाचकाची स्वतःची असेल. आवश्यक असल्यास संबंधित
+      तज्ज्ञांचा सल्ला घ्यावा.
+    </p>
 
-<h2>6. माहितीतील बदल</h2>
-<p>
-वेबसाइटवरील माहिती, लेख, योजना किंवा इतर सामग्रीमध्ये
-आवश्यकतेनुसार बदल, सुधारणा किंवा अपडेट केले जाऊ शकतात.
-वेबसाइटवरील माहिती अद्ययावत ठेवण्याचा प्रयत्न केला जातो.
-</p>
+    <h2>5. बाह्य वेबसाइट्स</h2>
+    <p>
+      या वेबसाइटवर इतर वेबसाइट्सच्या लिंक उपलब्ध असू शकतात.
+      त्या बाह्य वेबसाइटवरील माहिती, सेवा, नियम किंवा
+      सामग्रीवर शेतकरी मित्र वेबसाइटचे नियंत्रण नाही.
+      बाह्य वेबसाइटचा वापर वाचकाने स्वतःच्या जबाबदारीवर करावा.
+    </p>
 
-<h2>7. जबाबदारी</h2>
-<p>
-या वेबसाइटवरील माहितीचा वापर करून घेतलेल्या निर्णयांमुळे
-होणाऱ्या नुकसानासाठी किंवा परिणामांसाठी वेबसाइट
-कोणतीही हमी किंवा जबाबदारी स्वीकारत नाही.
-वाचकांनी संबंधित अधिकृत स्रोतांकडून माहितीची खात्री करावी.
-</p>
+    <h2>6. माहितीतील बदल</h2>
+    <p>
+      वेबसाइटवरील माहिती, लेख, योजना किंवा इतर सामग्रीमध्ये
+      आवश्यकतेनुसार बदल, सुधारणा किंवा अपडेट केले जाऊ शकतात.
+      वेबसाइटवरील माहिती अद्ययावत ठेवण्याचा प्रयत्न केला जातो.
+    </p>
 
-<h2>8. संपर्क</h2>
-<p>
-वेबसाइटवरील माहितीमध्ये त्रुटी, चुकीची माहिती किंवा
-सुधारणा सुचवायची असल्यास आमच्या
-<a href="contact.html" style="color:#16743b;">संपर्क पेज</a>
-द्वारे संदेश पाठवू शकता.
-</p>
+    <h2>7. जबाबदारी</h2>
+    <p>
+      या वेबसाइटवरील माहितीचा वापर करून घेतलेल्या निर्णयांमुळे
+      होणाऱ्या नुकसानासाठी किंवा परिणामांसाठी वेबसाइट
+      कोणतीही हमी किंवा जबाबदारी स्वीकारत नाही.
+      वाचकांनी संबंधित अधिकृत स्रोतांकडून माहितीची खात्री करावी.
+    </p>
 
-<div class="links">
-<a href="index.html">मुख्यपृष्ठ</a> |
-<a href="about.html">आमच्याबद्दल</a> |
-<a href="contact.html">संपर्क करा</a> |
-<a href="privacy.html">Privacy Policy</a>
-</div>
+    <h2>8. संपर्क</h2>
+    <p>
+      वेबसाइटवरील माहितीमध्ये त्रुटी, चुकीची माहिती किंवा
+      सुधारणा सुचवायची असल्यास आमच्या
+      <a class="contact-link" href="contact.html">संपर्क पेज</a>
+      द्वारे संदेश पाठवू शकता.
+    </p>
 
-</div>
-</div>
+  </article>
+</main>
 
-</body>
-</html>
+<footer>
+  <p>© 2026 शेतकरी मित्र | सर्व हक्क राखीव</p>
+  <p>
+    <a href="index.html">मुख्यपृष्ठ</a> |
+    <a href="about.html">आमच्याबद्दल</a> |
+    <a href="contact.html">संपर्क करा</a> |
+    <a href="privacy.html">Privacy Policy</a>
+  </p>
+</footer>
+
 </body>
 </html>
