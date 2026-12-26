@@ -3,7 +3,7 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\n<meta name="theme-color" content="#14532d">\n<meta name="color-scheme" content="light">
 
 <title>अस्वीकरण (Disclaimer) | शेतकरी मित्र</title>
 <meta name="description" content="शेतकरी मित्र वेबसाइटवरील सरकारी योजना, कृषी माहिती, अनुदान, पीक विमा, हवामान आणि शेतीविषयक मार्गदर्शनाबाबत महत्त्वाचे अस्वीकरण व सूचना.">
@@ -11,262 +11,85 @@
 <link rel="canonical" href="https://shetmitra.in/disclaimer.html">
 
 <style>
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+:root{--green:#14532d;--green2:#237b42;--bg:#f5faf5;--text:#24352a;--muted:#66736a;--border:#dce8df}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
+a{color:var(--green2)}
+.wrap{width:min(1000px,92%);margin:auto}
+.site-header{background:var(--green);color:#fff;box-shadow:0 3px 14px #123d2220}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small{font-size:11px;font-weight:500;color:#e2f2e5}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.nav{display:flex;align-items:center;gap:8px}
+.nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 10px;border-radius:8px}
+.nav a:hover,.nav a:focus{background:#ffffff20}
+.menu-toggle{display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+main{padding:20px 0 38px}
+.breadcrumb{font-size:13px;color:var(--muted);margin:0 0 12px}
+.breadcrumb a{color:var(--green2);text-decoration:none}
+.content{background:#fff;border:1px solid var(--border);border-radius:13px;padding:clamp(16px,3vw,26px);box-shadow:0 3px 12px #153e2008}
+h1{color:var(--green);font-size:clamp(23px,4vw,30px);line-height:1.35;margin:0 0 16px}
+h2{color:var(--green);font-size:clamp(17px,2.8vw,20px);line-height:1.45;margin:23px 0 7px}
+p{font-size:14px;margin:0 0 11px}
+ul{padding-left:22px;margin:8px 0 14px}
+li{font-size:14px;margin-bottom:5px}
+.notice{background:#fff8e6;border:1px solid #f0d99b;border-left:4px solid #d49b20;border-radius:11px;padding:12px 14px;margin:0 0 18px;font-size:14px}
+.notice strong{color:#694b08;display:block;margin-bottom:4px}
+.notice p{margin:0}
+.content a{color:var(--green2);font-weight:700;text-decoration:none}
+.content a:hover{text-decoration:underline}
+.last-note{background:#eff8f0;border:1px solid #cfe4d3;border-radius:11px;padding:13px;margin-top:20px;font-size:14px}
+footer{background:#103d23;color:#e4f2e7;padding:22px 0;font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footer-title{font-size:16px;font-weight:800;color:#fff;margin:0 0 3px}
+.footer-desc{font-size:13px;color:#e4f2e7;margin:0}
+.footlinks{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.footlinks a{color:#fff;text-decoration:none}
+.footlinks a:hover{text-decoration:underline}
+.copyright{font-size:12px;color:#e4f2e7;margin:12px 0 0}
+@media(max-width:800px){
+.top{min-height:68px}
+.menu-toggle{display:inline-flex;align-items:center;gap:7px}
+.nav{display:none;position:absolute;z-index:20;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}
+.nav.open{display:flex}
+.nav a{padding:11px 12px;font-size:14px}
+.site-header{position:relative}
 }
-
-body{
-  font-family:Arial,"Noto Sans Devanagari",sans-serif;
-  background:#f5f8f5;
-  color:#26352b;
-  line-height:1.8;
+@media(max-width:480px){
+.wrap{width:92%}
+main{padding:16px 0 30px}
+.content{padding:16px 14px}
+p,li{font-size:13px}
+h2{margin-top:20px}
+.foot{display:block}
+.footlinks{margin-top:12px;gap:10px 14px}
 }
-
-/* Header */
-header{
-  background:#14532d;
-  color:#fff;
-  padding:15px;
-}
-
-.header-inner{
-  max-width:1100px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:12px;
-}
-
-.logo{
-  color:#fff;
-  text-decoration:none;
-  font-size:22px;
-  font-weight:bold;
-}
-
-.tagline{
-  font-size:12px;
-  color:#e4f1e7;
-}
-
-nav{
-  display:flex;
-  align-items:center;
-  flex-wrap:wrap;
-  gap:16px;
-}
-
-nav a{
-  color:#fff;
-  text-decoration:none;
-  font-size:14px;
-}
-
-nav a:hover{
-  text-decoration:underline;
-}
-
-/* Main content */
-.container{
-  max-width:950px;
-  margin:25px auto;
-  padding:0 15px;
-}
-
-.breadcrumb{
-  font-size:13px;
-  color:#68766b;
-  margin-bottom:12px;
-}
-
-.breadcrumb a{
-  color:#237b42;
-  text-decoration:none;
-}
-
-.content{
-  background:#fff;
-  padding:25px;
-  border:1px solid #e2eae3;
-  border-radius:12px;
-  box-shadow:0 3px 12px rgba(0,0,0,.04);
-}
-
-h1{
-  color:#14532d;
-  font-size:27px;
-  line-height:1.5;
-  margin-bottom:15px;
-}
-
-h2{
-  color:#14532d;
-  font-size:19px;
-  margin:24px 0 8px;
-  line-height:1.5;
-}
-
-p{
-  font-size:15px;
-  margin-bottom:10px;
-}
-
-ul{
-  padding-left:23px;
-  margin:8px 0 14px;
-}
-
-li{
-  font-size:15px;
-  margin-bottom:5px;
-}
-
-.notice{
-  background:#f0f7f0;
-  border-left:4px solid #237b42;
-  padding:14px 16px;
-  border-radius:7px;
-  margin-bottom:20px;
-}
-
-.notice strong{
-  color:#14532d;
-}
-
-.content a{
-  color:#176b37;
-  font-weight:600;
-  text-decoration:none;
-}
-
-.content a:hover{
-  text-decoration:underline;
-}
-
-.last-note{
-  background:#f5f8f5;
-  padding:13px;
-  border-radius:7px;
-  margin-top:20px;
-}
-
-/* Footer */
-footer{
-  background:#14532d;
-  color:#fff;
-  text-align:center;
-  padding:20px 12px;
-  margin-top:30px;
-}
-
-.footer-title{
-  font-size:17px;
-  font-weight:bold;
-  margin-bottom:3px;
-}
-
-.footer-desc{
-  font-size:13px;
-  color:#e4f1e7;
-  margin-bottom:12px;
-}
-
-.footer-links{
-  display:flex;
-  justify-content:center;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-bottom:10px;
-}
-
-.footer-links a{
-  color:#fff;
-  text-decoration:none;
-  font-size:13px;
-}
-
-.footer-links a:hover{
-  text-decoration:underline;
-}
-
-.copyright{
-  font-size:12px;
-  color:#e4f1e7;
-  margin:0;
-}
-
-/* Mobile */
-@media(max-width:650px){
-
-  .header-inner{
-    flex-direction:column;
-    align-items:flex-start;
-  }
-
-  .logo{
-    font-size:21px;
-  }
-
-  nav{
-    gap:10px 14px;
-  }
-
-  nav a{
-    font-size:13px;
-  }
-
-  .container{
-    margin:17px auto;
-    padding:0 12px;
-  }
-
-  .content{
-    padding:18px 15px;
-  }
-
-  h1{
-    font-size:23px;
-  }
-
-  h2{
-    font-size:17px;
-    margin-top:20px;
-  }
-
-  p,li{
-    font-size:14px;
-  }
-}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 
 <body>
 
-<!-- Header -->
-<header>
-  <div class="header-inner">
-
-    <div>
-      <a class="logo" href="index.html">🌱 शेतकरी मित्र | Shetmitra</a>
-      <p class="tagline">शेतकऱ्यांसाठी सरकारी योजना आणि शेतीविषयक माहिती केंद्र</p>
-    </div>
-
-    <nav>
-      <a href="index.html">मुख्यपृष्ठ</a>
-      <a href="index.html#yojana">शासकीय योजना</a>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
       <a href="about.html">आमच्याबद्दल</a>
-      <a href="contact.html">संपर्क</a>
     </nav>
-
   </div>
 </header>
 
 <!-- Main -->
-<main class="container">
+<main class="wrap">
 
   <div class="breadcrumb">
     <a href="index.html">मुख्यपृष्ठ</a> › अस्वीकरण
@@ -460,30 +283,36 @@ footer{
   </article>
 </main>
 
-<!-- Footer -->
 <footer>
-
-  <p class="footer-title">🌱 Shetmitra – शेतकऱ्यांसाठी माहिती केंद्र</p>
-
-  <p class="footer-desc">
-    शेती, शासकीय योजना आणि शेतकरी मार्गदर्शन
-  </p>
-
-  <div class="footer-links">
-    <a href="about.html">आमच्याबद्दल</a>
-    <span>|</span>
-    <a href="privacy.html">Privacy Policy</a>
-    <span>|</span>
-    <a href="disclaimer.html">Disclaimer</a>
-    <span>|</span>
-    <a href="contact.html">संपर्क</a>
+  <div class="wrap foot">
+    <div>
+      <p class="footer-title">🌱 शेतकरी मित्र</p>
+      <p class="footer-desc">शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
   </div>
-
-  <p class="copyright">
-    © 2026 Shetmitra. All Rights Reserved.
-  </p>
-
+  <div class="wrap"><p class="copyright">© 2026 Shetkari Mitra. सर्व हक्क राखीव.</p></div>
 </footer>
+
+<script>
+const menuButton = document.querySelector('.menu-toggle');
+const mainNav = document.querySelector('#mainNav');
+menuButton.addEventListener('click', () => {
+  const isOpen = mainNav.classList.toggle('open');
+  menuButton.setAttribute('aria-expanded', String(isOpen));
+});
+mainNav.querySelectorAll('a').forEach(link => {
+  link.addEventListener('click', () => {
+    mainNav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+  });
+});
+</script>
 
 </body>
 </html>
