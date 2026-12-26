@@ -3,287 +3,486 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजना | Shetmitra</title>
-<meta name="description" content="मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजना, पशुपालन, पात्रता, अनुदान, कागदपत्रे आणि अर्ज प्रक्रिया.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजना | शेतकरी मित्र</title>
+<meta name="description" content="मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजनेतील गाय, म्हैस, शेळी, मेंढी, कुक्कुटपालन, वैरण विकास, पात्रता, कागदपत्रे आणि अर्ज प्रक्रियेची माहिती.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://shetmitra.in/pashudhan-yojana.html">
+<meta name="theme-color" content="#14532d">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --green:#14532d;
+  --green2:#237b42;
+  --bg:#f5faf5;
+  --text:#24352a;
+  --muted:#66736a;
+  --border:#dce8df;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{
-font-family:Arial,sans-serif;
-background:#f4f7f3;
-color:#26372b;
-line-height:1.7
+  margin:0;
+  font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
 }
+a{color:var(--green2)}
+.wrap{width:min(1120px,92%);margin:auto}
 
-/* HEADER - सध्याच्या साइटप्रमाणे */
-header{
-background:#124b35;
-color:white;
-padding:13px 16px
+.site-header{
+  background:var(--green);
+  color:#fff;
+  box-shadow:0 3px 14px #123d2220;
 }
-nav{
-max-width:900px;
-margin:auto;
-display:flex;
-justify-content:space-between;
-align-items:center
+.top{
+  min-height:76px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+  padding:10px 0;
 }
-.logo{font-size:22px;font-weight:bold}
-.logo span{color:#a8e6a0}
-nav a{color:white;text-decoration:none;font-size:14px}
-
+.brand{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#fff;
+  text-decoration:none;
+  font-weight:800;
+  font-size:19px;
+  line-height:1.25;
+}
+.brand small{
+  font-size:11px;
+  font-weight:500;
+  color:#e2f2e5;
+}
+.logo{
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:13px;
+  background:#ffffff20;
+  font-size:25px;
+}
+.nav{display:flex;align-items:center;gap:8px}
+.nav a{
+  color:#fff;
+  text-decoration:none;
+  font-size:13px;
+  font-weight:650;
+  padding:8px 10px;
+  border-radius:8px;
+}
+.nav a:hover{background:#ffffff20}
+.menu-toggle{
+  display:none;
+  background:#ffffff18;
+  color:#fff;
+  border:1px solid #ffffff55;
+  border-radius:9px;
+  padding:8px 11px;
+  font-size:14px;
+  font-weight:700;
+}
 .hero{
-max-width:900px;
-margin:12px auto;
-padding:20px;
-background:linear-gradient(135deg,#124b35,#438b54);
-color:white;
-border-radius:14px
+  background:linear-gradient(120deg,#104323,#237b42 68%,#398b50);
+  color:#fff;
+  padding:clamp(30px,6vw,48px) 0;
 }
-.hero .tag{font-size:13px;color:#d5f2d2}
-.hero h1{font-size:23px;line-height:1.5;margin:7px 0}
-.hero p{font-size:14px}
-
-.alert{
-max-width:900px;
-margin:12px auto;
-padding:12px 14px;
-background:#fff3cd;
-color:#664d03;
-border:1px solid #ffdf80;
-border-radius:10px;
-font-size:13px
+.hero-inner{max-width:790px}
+.tag{
+  display:inline-block;
+  border:1px solid #ffffff70;
+  background:#ffffff12;
+  border-radius:30px;
+  padding:5px 12px;
+  font-size:12px;
 }
-
-.wrap{
-max-width:900px;
-margin:auto;
-padding:12px
+.hero h1{
+  font-size:clamp(26px,5vw,40px);
+  line-height:1.4;
+  margin:13px 0 9px;
 }
-.heading{text-align:center;margin:12px 0}
-.heading h2{font-size:21px;color:#175c37}
-.heading p{font-size:13px;color:#657469}
-
-.section{
-background:white;
-border:1px solid #e2eae0;
-border-radius:10px;
-padding:13px;
-margin-bottom:10px
+.hero p{
+  color:#e5f4e8;
+  max-width:700px;
+  font-size:15px;
+  margin:0;
 }
-.section h3{
-font-size:16px;
-color:#175c37;
-margin-bottom:5px
+main{padding:14px 0 38px}
+section{margin:25px 0}
+h2{
+  color:var(--green);
+  margin:0 0 8px;
+  font-size:clamp(20px,3vw,24px);
+  line-height:1.4;
 }
-.section p{
-font-size:13.5px;
-margin:4px 0;
-color:#46564a
+h3{
+  color:var(--green);
+  margin:0 0 7px;
+  font-size:17px;
 }
-.section ul{
-padding-left:19px;
-font-size:13.5px
+p{margin:8px 0 12px}
+.intro{
+  color:var(--muted);
+  margin:0 0 13px;
+  font-size:14px;
 }
-.section li{margin:3px 0}
-
-.note{
-background:#fff5dd;
-border:1px solid #efdfb5;
-border-radius:10px;
-padding:12px;
-font-size:13px;
-margin-top:12px
+.notice{
+  background:#fff8e6;
+  border:1px solid #f0d99b;
+  border-left:4px solid #d49b20;
+  border-radius:11px;
+  padding:12px 14px;
+  margin:16px 0;
+  font-size:14px;
 }
-.btn{
-display:block;
-text-align:center;
-background:#175c37;
-color:white;
-text-decoration:none;
-padding:10px;
-border-radius:8px;
-margin-top:9px;
-font-size:14px;
-font-weight:bold
+.card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:13px;
+  padding:16px;
+  margin:12px 0;
+  box-shadow:0 3px 12px #153e2008;
+}
+.card p:last-child{margin-bottom:0}
+.info-list{padding-left:22px}
+.info-list li{margin:6px 0}
+.quick-link{
+  display:inline-block;
+  background:#eff8f0;
+  border:1px solid #cfe4d3;
+  padding:10px 14px;
+  border-radius:9px;
+  text-decoration:none;
+  font-weight:700;
+  margin:5px 0;
+}
+.aboutbox{
+  background:#eff8f0;
+  border:1px solid #cfe4d3;
+  border-radius:12px;
+  padding:14px;
+  font-size:14px;
 }
 footer{
-background:#124b35;
-color:white;
-text-align:center;
-padding:18px;
-margin-top:20px;
-font-size:13px
+  background:#103d23;
+  color:#e4f2e7;
+  padding:22px 0;
+  font-size:13px;
+}
+footer a{color:#fff}
+.foot{
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.footlinks{display:flex;gap:12px;flex-wrap:wrap}
+.footlinks a{text-decoration:none}
+.footlinks a:hover{text-decoration:underline}
+
+@media(max-width:800px){
+  .top{min-height:68px}
+  .menu-toggle{
+    display:inline-flex;
+    align-items:center;
+    gap:7px;
+  }
+  .nav{
+    display:none;
+    position:absolute;
+    z-index:20;
+    top:68px;
+    left:4%;
+    right:4%;
+    padding:10px;
+    background:#103d23;
+    border:1px solid #ffffff35;
+    border-radius:12px;
+    box-shadow:0 8px 22px #0003;
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px;font-size:14px}
+  .site-header{position:relative}
 }
 @media(max-width:480px){
-.hero h1{font-size:20px}
-.wrap{padding:10px}
-.section{padding:11px}
+  .wrap{width:92%}
+  .hero{padding:29px 0}
+  .card{padding:13px;border-radius:11px}
+  .notice{font-size:13px}
+  .foot{display:block}
+  .footlinks{margin-top:12px;gap:10px 14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
 }
 </style>
 </head>
 
 <body>
 
-<header>
-<nav>
-<div class="logo">🌱 Shet<span>mitra</span></div>
-<a href="index.html">⌂ मुख्यपृष्ठ</a>
-</nav>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button"
+      aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero">
-<div class="tag">🐄 पशुसंवर्धन • योजना माहिती</div>
-<h1>मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजना</h1>
-<p>पशुपालन व्यवसाय, विविध योजना घटक, लाभ, पात्रता आणि अर्ज प्रक्रियेची माहिती.</p>
-</section>
-
-<div class="alert">
-📢 <b>महत्त्वाची सूचना:</b> योजनेचे अनुदान, पात्रता, अर्जाची तारीख व आवश्यक कागदपत्रे अधिकृत शासन निर्णयानुसार तपासा.
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-inner">
+      <span class="tag">🐄 पशुसंवर्धन • योजना माहिती</span>
+      <h1>मुख्यमंत्री ग्रामीण पशुधन उद्योजकता योजना</h1>
+      <p>
+        पशुपालन व्यवसाय, विविध योजना घटक, संभाव्य लाभ,
+        पात्रता, आवश्यक कागदपत्रे आणि अर्ज प्रक्रियेची माहिती.
+      </p>
+    </div>
+  </div>
 </div>
 
 <main class="wrap">
 
-<div class="heading">
-<h2>योजनेअंतर्गत उपलब्ध घटक</h2>
-<p>पशुपालन व्यवसायासाठी विविध घटकांची माहिती</p>
+<div class="notice">
+  <strong>📢 महत्त्वाची सूचना:</strong>
+  योजनेचे अनुदान, पात्रता, अर्जाची तारीख आणि आवश्यक कागदपत्रे
+  अधिकृत शासन निर्णयानुसार तपासा. प्रत्येक घटकाचे नियम वेगळे असू शकतात.
 </div>
 
-<div class="section">
-<h3>🐄 1. दुधाळ गाय / म्हैस प्रकल्प</h3>
-<p><b>उद्देश:</b> दूध उत्पादन वाढवणे आणि ग्रामीण भागात दुग्धव्यवसायाला चालना देणे.</p>
-<p><b>लाभ:</b> पात्रतेनुसार दुधाळ जनावरांची खरेदी, विमा व प्रकल्पासाठी आर्थिक सहाय्य मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> जनावरांची संख्या, प्रकल्प खर्च आणि अनुदानाचे प्रमाण संबंधित घटकाच्या नियमांनुसार ठरते.</p>
-</div>
+<section>
+  <h2>योजनेअंतर्गत उपलब्ध घटक</h2>
+  <p class="intro">पशुपालन व्यवसायासाठी विविध घटकांची माहिती.</p>
 
-<div class="section">
-<h3>🐐 2. शेळी / मेंढी पालन</h3>
-<p><b>उद्देश:</b> ग्रामीण भागात शेळी व मेंढी पालन व्यवसायाला प्रोत्साहन देणे.</p>
-<p><b>लाभ:</b> मंजूर घटकानुसार शेळी किंवा मेंढी गट वाटप आणि आर्थिक सहाय्य मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> गटातील जनावरांची संख्या, विमा आणि अनुदानाचे नियम अधिकृत सूचनेनुसार लागू असतात.</p>
-</div>
+  <div class="card">
+    <h3>🐄 1. दुधाळ गाय / म्हैस प्रकल्प</h3>
+    <p><strong>उद्देश:</strong> दूध उत्पादन वाढवणे आणि ग्रामीण भागात दुग्धव्यवसायाला चालना देणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> पात्रतेनुसार दुधाळ जनावरांची खरेदी, विमा व प्रकल्पासाठी आर्थिक सहाय्य मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> जनावरांची संख्या, प्रकल्प खर्च आणि अनुदानाचे प्रमाण संबंधित घटकाच्या नियमांनुसार ठरते.</p>
+  </div>
 
-<div class="section">
-<h3>🐔 3. कुक्कुटपालन योजना</h3>
-<p><b>उद्देश:</b> अंडी उत्पादन व कुक्कुटपालन व्यवसाय वाढवणे.</p>
-<p><b>लाभ:</b> योजनेच्या घटकानुसार पक्षी संगोपन, शेड, खाद्य आणि आवश्यक साधनांसाठी सहाय्य मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> पक्ष्यांची संख्या आणि अनुदानाची रक्कम मंजूर योजनेनुसार तपासावी.</p>
-</div>
+  <div class="card">
+    <h3>🐐 2. शेळी / मेंढी पालन</h3>
+    <p><strong>उद्देश:</strong> ग्रामीण भागात शेळी व मेंढी पालन व्यवसायाला प्रोत्साहन देणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> मंजूर घटकानुसार शेळी किंवा मेंढी गट वाटप आणि आर्थिक सहाय्य मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> गटातील जनावरांची संख्या, विमा आणि अनुदानाचे नियम अधिकृत सूचनेनुसार लागू असतात.</p>
+  </div>
 
-<div class="section">
-<h3>🐖 4. वराह पालन योजना</h3>
-<p><b>उद्देश:</b> वराह पालन व्यवसाय सुरू करण्यासाठी आणि वाढवण्यासाठी प्रोत्साहन देणे.</p>
-<p><b>लाभ:</b> उपलब्ध घटकानुसार वराह गट, संगोपन आणि व्यवसायासाठी आर्थिक सहाय्य मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> गट वाटप, विमा आणि पात्रता शासन निर्णयानुसार ठरते.</p>
-</div>
+  <div class="card">
+    <h3>🐔 3. कुक्कुटपालन योजना</h3>
+    <p><strong>उद्देश:</strong> अंडी उत्पादन व कुक्कुटपालन व्यवसाय वाढवणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> योजनेच्या घटकानुसार पक्षी संगोपन, शेड, खाद्य आणि आवश्यक साधनांसाठी सहाय्य मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> पक्ष्यांची संख्या आणि अनुदानाची रक्कम मंजूर योजनेनुसार तपासावी.</p>
+  </div>
 
-<div class="section">
-<h3>🌾 5. वैरण विकास योजना</h3>
-<p><b>उद्देश:</b> पशुधनासाठी हिरवा व पौष्टिक चारा उपलब्ध करून देणे.</p>
-<p><b>लाभ:</b> वैरण बियाणे, चारा उत्पादन आणि वैरण लागवडीसाठी घटकांनुसार मदत मिळू शकते.</p>
-<p><b>फायदा:</b> जनावरांसाठी चारा उपलब्धता वाढवून पशुपालन खर्च कमी करण्यास मदत होते.</p>
-</div>
+  <div class="card">
+    <h3>🐖 4. वराह पालन योजना</h3>
+    <p><strong>उद्देश:</strong> वराह पालन व्यवसाय सुरू करण्यासाठी आणि वाढवण्यासाठी प्रोत्साहन देणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> उपलब्ध घटकानुसार वराह गट, संगोपन आणि व्यवसायासाठी आर्थिक सहाय्य मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> गट वाटप, विमा आणि पात्रता शासन निर्णयानुसार ठरते.</p>
+  </div>
 
-<div class="section">
-<h3>⚙️ 6. कडबाकुट्टी यंत्र अनुदान</h3>
-<p><b>उद्देश:</b> जनावरांसाठी चारा बारीक करून तयार करणे सोपे करणे.</p>
-<p><b>लाभ:</b> पात्र लाभार्थ्यांना कडबाकुट्टी यंत्र खरेदीसाठी अनुदान मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> यंत्राची किंमत, पशुधन संख्या आणि अनुदानाचे प्रमाण अधिकृत निकषांनुसार तपासावे.</p>
-</div>
+  <div class="card">
+    <h3>🌾 5. वैरण विकास योजना</h3>
+    <p><strong>उद्देश:</strong> पशुधनासाठी हिरवा व पौष्टिक चारा उपलब्ध करून देणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> वैरण बियाणे, चारा उत्पादन आणि वैरण लागवडीसाठी घटकांनुसार मदत मिळू शकते.</p>
+    <p><strong>फायदा:</strong> जनावरांसाठी चारा उपलब्धता वाढवून पशुपालन खर्च कमी करण्यास मदत होऊ शकते.</p>
+  </div>
 
-<div class="section">
-<h3>🐃 7. देशी बैलजोडी खरेदी</h3>
-<p><b>उद्देश:</b> शेतीच्या कामासाठी देशी बैलजोडी उपलब्ध होण्यास मदत करणे.</p>
-<p><b>लाभ:</b> पात्र शेतकऱ्यांना बैलजोडी खरेदीसाठी आर्थिक सहाय्य मिळू शकते.</p>
-<p><b>महत्त्वाचे:</b> अनुदान आणि पात्रता शासनाच्या मंजूर नियमांनुसार लागू राहते.</p>
-</div>
+  <div class="card">
+    <h3>⚙️ 6. कडबाकुट्टी यंत्र अनुदान</h3>
+    <p><strong>उद्देश:</strong> जनावरांसाठी चारा बारीक करून तयार करणे सोपे करणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> पात्र लाभार्थ्यांना कडबाकुट्टी यंत्र खरेदीसाठी अनुदान मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> यंत्राची किंमत, पशुधन संख्या आणि अनुदानाचे प्रमाण अधिकृत निकषांनुसार तपासावे.</p>
+  </div>
 
-<div class="section">
-<h3>🐮 8. नर पारडू / रेडकू संगोपन</h3>
-<p><b>उद्देश:</b> नर पारडू किंवा रेडकू संगोपनाला प्रोत्साहन देणे.</p>
-<p><b>लाभ:</b> संबंधित योजनेच्या घटकानुसार संगोपनासाठी आर्थिक सहाय्य उपलब्ध होऊ शकते.</p>
-<p><b>महत्त्वाचे:</b> लाभार्थी पात्रता आणि सहाय्याची माहिती अधिकृत सूचनेनुसार तपासावी.</p>
-</div>
+  <div class="card">
+    <h3>🐃 7. देशी बैलजोडी खरेदी</h3>
+    <p><strong>उद्देश:</strong> शेतीच्या कामासाठी देशी बैलजोडी उपलब्ध होण्यास मदत करणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> पात्र शेतकऱ्यांना बैलजोडी खरेदीसाठी आर्थिक सहाय्य मिळू शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> अनुदान आणि पात्रता शासनाच्या मंजूर नियमांनुसार लागू राहते.</p>
+  </div>
 
-<div class="heading">
-<h2>योजनेविषयी महत्त्वाची माहिती</h2>
-</div>
+  <div class="card">
+    <h3>🐮 8. नर पारडू / रेडकू संगोपन</h3>
+    <p><strong>उद्देश:</strong> नर पारडू किंवा रेडकू संगोपनाला प्रोत्साहन देणे.</p>
+    <p><strong>संभाव्य लाभ:</strong> संबंधित योजनेच्या घटकानुसार संगोपनासाठी आर्थिक सहाय्य उपलब्ध होऊ शकते.</p>
+    <p><strong>महत्त्वाचे:</strong> लाभार्थी पात्रता आणि सहाय्याची माहिती अधिकृत सूचनेनुसार तपासावी.</p>
+  </div>
+</section>
 
-<div class="section">
-<h3>🎯 योजनेची उद्दिष्टे</h3>
-<ul>
-<li>ग्रामीण भागात पशुपालन व्यवसाय वाढवणे.</li>
-<li>शेतकरी आणि ग्रामीण युवकांना रोजगार उपलब्ध करणे.</li>
-<li>पशुधन आधारित उद्योजकतेला चालना देणे.</li>
-<li>दूध, मांस आणि अंडी उत्पादन वाढविण्यास मदत करणे.</li>
-<li>ग्रामीण कुटुंबांचे उत्पन्न वाढविण्यास मदत करणे.</li>
-</ul>
-</div>
+<section>
+  <h2>🎯 योजनेची उद्दिष्टे</h2>
+  <div class="card">
+    <ul class="info-list">
+      <li>ग्रामीण भागात पशुपालन व्यवसाय वाढवणे.</li>
+      <li>शेतकरी आणि ग्रामीण युवकांना रोजगाराच्या संधी उपलब्ध करून देणे.</li>
+      <li>पशुधन आधारित उद्योजकतेला चालना देणे.</li>
+      <li>दूध, मांस आणि अंडी उत्पादन वाढविण्यास मदत करणे.</li>
+      <li>ग्रामीण कुटुंबांचे उत्पन्न वाढविण्यास मदत करणे.</li>
+    </ul>
+  </div>
+</section>
 
-<div class="section">
-<h3>👤 पात्रता</h3>
-<ul>
-<li>अर्जदाराने संबंधित घटकाच्या अधिकृत पात्रता अटी पूर्ण केलेल्या असाव्यात.</li>
-<li>आवश्यक जमीन किंवा व्यवसायासंबंधी अटी लागू असल्यास पूर्ण कराव्यात.</li>
-<li>प्रवर्गानुसार आवश्यक प्रमाणपत्रे सादर करावीत.</li>
-<li>शासनाच्या निर्धारित अटी व नियमांचे पालन करावे.</li>
-</ul>
-<p>प्रत्येक घटकासाठी पात्रता वेगळी असू शकते.</p>
-</div>
+<section>
+  <h2>👤 योजनेसाठी पात्रता</h2>
+  <div class="card">
+    <p>अर्ज करताना संबंधित घटकाच्या अधिकृत पात्रता अटी तपासणे आवश्यक आहे.</p>
+    <ul class="info-list">
+      <li>अर्जदाराने संबंधित घटकाच्या पात्रता अटी पूर्ण केलेल्या असाव्यात.</li>
+      <li>आवश्यक जमीन किंवा व्यवसायासंबंधी अटी लागू असल्यास त्या पूर्ण कराव्यात.</li>
+      <li>प्रवर्गानुसार आवश्यक प्रमाणपत्रे सादर करावीत.</li>
+      <li>शासनाच्या निर्धारित अटी व नियमांचे पालन करावे.</li>
+    </ul>
+    <p>प्रत्येक घटकासाठी पात्रता वेगळी असू शकते. अंतिम पात्रता अधिकृत जाहिरातीनुसार तपासावी.</p>
+  </div>
+</section>
 
-<div class="section">
-<h3>📄 आवश्यक कागदपत्रे</h3>
-<ul>
-<li>आधार कार्ड</li>
-<li>बँक पासबुक</li>
-<li>पासपोर्ट आकाराचा फोटो</li>
-<li>रहिवासी पुरावा</li>
-<li>7/12 उतारा (लागू असल्यास)</li>
-<li>जात प्रमाणपत्र (लागू असल्यास)</li>
-<li>व्यवसायासंबंधी कागदपत्रे</li>
-<li>इतर आवश्यक प्रमाणपत्रे</li>
-</ul>
-<p>अंतिम कागदपत्रांची यादी संबंधित अधिकृत जाहिरातीनुसार तपासावी.</p>
-</div>
+<section>
+  <h2>📄 आवश्यक कागदपत्रे</h2>
+  <div class="card">
+    <p>सामान्यतः खालील कागदपत्रे मागितली जाऊ शकतात:</p>
+    <ul class="info-list">
+      <li>आधार कार्ड</li>
+      <li>बँक पासबुक</li>
+      <li>पासपोर्ट आकाराचा फोटो</li>
+      <li>रहिवासी पुरावा</li>
+      <li>7/12 उतारा (लागू असल्यास)</li>
+      <li>जात प्रमाणपत्र (लागू असल्यास)</li>
+      <li>व्यवसायासंबंधी कागदपत्रे</li>
+      <li>इतर आवश्यक प्रमाणपत्रे</li>
+    </ul>
+    <p>अंतिम कागदपत्रांची यादी संबंधित अधिकृत जाहिरातीनुसार तपासावी.</p>
+  </div>
+</section>
 
-<div class="section">
-<h3>📝 अर्ज कसा करावा?</h3>
-<ul>
-<li>योजनेची अधिकृत जाहिरात किंवा शासन निर्णय वाचा.</li>
-<li>आपल्या घटकाची पात्रता आणि अटी तपासा.</li>
-<li>आवश्यक कागदपत्रे तयार ठेवा.</li>
-<li>अधिकृत पोर्टल किंवा संबंधित पशुसंवर्धन कार्यालयामार्फत अर्ज करा.</li>
-<li>अर्जाची पावती जतन करा.</li>
-<li>अर्जाच्या स्थितीबाबत संबंधित कार्यालयाकडून माहिती घ्या.</li>
-</ul>
-</div>
+<section>
+  <h2>📝 अर्ज कसा करावा?</h2>
+  <div class="card">
+    <ol class="info-list">
+      <li>योजनेची अधिकृत जाहिरात किंवा शासन निर्णय वाचा.</li>
+      <li>आपल्या घटकाची पात्रता आणि अटी तपासा.</li>
+      <li>आवश्यक कागदपत्रे तयार ठेवा.</li>
+      <li>अधिकृत पोर्टल किंवा संबंधित पशुसंवर्धन कार्यालयामार्फत अर्ज करा.</li>
+      <li>अर्जाची पावती जतन करा.</li>
+      <li>अर्जाच्या स्थितीबाबत संबंधित कार्यालयाकडून माहिती घ्या.</li>
+    </ol>
+  </div>
+</section>
 
-<div class="section">
-<h3>💰 अनुदानाबाबत माहिती</h3>
-<p>अनुदानाचे प्रमाण, प्रकल्प किंमत आणि लाभार्थी हिस्सा हा योजनेच्या घटकानुसार, प्रवर्गानुसार व शासनाच्या मंजूर नियमांनुसार बदलू शकतो.</p>
-<p>अचूक अनुदानाची रक्कम जाणून घेण्यासाठी संबंधित शासन निर्णय आणि अधिकृत जाहिरात तपासा.</p>
-</div>
+<section>
+  <h2>💰 अनुदानाबाबत महत्त्वाची माहिती</h2>
+  <div class="card">
+    <p>
+      अनुदानाचे प्रमाण, प्रकल्प किंमत आणि लाभार्थी हिस्सा हा
+      योजनेच्या घटकानुसार, प्रवर्गानुसार व शासनाच्या मंजूर
+      नियमांनुसार बदलू शकतो.
+    </p>
+    <p>
+      त्यामुळे सर्व घटकांसाठी एकच अनुदानाची रक्कम लागू आहे
+      असे समजू नये. अचूक रक्कम जाणून घेण्यासाठी संबंधित
+      शासन निर्णय आणि अधिकृत जाहिरात तपासा.
+    </p>
+  </div>
+</section>
 
-<div class="section">
-<h3>🌐 अधिकृत माहिती व वेबसाइट</h3>
-<p>पशुसंवर्धन विभागाच्या अधिकृत वेबसाइटवर योजना, शासन निर्णय, अर्ज आणि विभागीय सूचना तपासा.</p>
-<a class="btn" href="https://dahd.maharashtra.gov.in/" target="_blank" rel="noopener">अधिकृत वेबसाइट उघडा ↗</a>
-</div>
+<section>
+  <h2>🌐 अधिकृत माहिती व वेबसाइट</h2>
+  <div class="card">
+    <p>
+      पशुसंवर्धन विभागाच्या अधिकृत वेबसाइटवर योजना,
+      शासन निर्णय आणि विभागीय सूचना तपासा.
+    </p>
+    <a class="quick-link"
+       href="https://dahd.maharashtra.gov.in/"
+       target="_blank"
+       rel="noopener noreferrer">
+       पशुसंवर्धन विभागाची अधिकृत वेबसाइट →
+    </a>
+  </div>
+</section>
 
-<div class="note">
-<b>महत्त्वाची सूचना:</b> Shetmitra ही स्वतंत्र माहिती वेबसाइट आहे, सरकारी वेबसाइट नाही. येथे दिलेली माहिती मार्गदर्शनासाठी आहे. योजनेचे लाभ, अनुदान, पात्रता, अर्जाची तारीख आणि निवड प्रक्रिया अधिकृत शासन निर्णयानुसार तपासा.
+<section>
+  <h2>🌱 शेतकरी मित्र बद्दल</h2>
+  <div class="aboutbox">
+    <p>
+      शेतकरी मित्र हे शेतकऱ्यांसाठी तयार केलेले स्वतंत्र
+      माहिती व्यासपीठ आहे. सरकारी कृषी योजना, अनुदान,
+      शेती तंत्रज्ञान आणि उपयुक्त माहिती सोप्या मराठीत
+      उपलब्ध करून देणे हा आमचा उद्देश आहे.
+    </p>
+    <a href="about.html">आमच्याबद्दल अधिक वाचा →</a>
+  </div>
+</section>
+
+<div class="notice">
+  <strong>महत्त्वाची सूचना:</strong>
+  शेतकरी मित्र ही स्वतंत्र माहिती वेबसाइट आहे, सरकारी वेबसाइट नाही.
+  येथे दिलेली माहिती मार्गदर्शनासाठी आहे. योजनेचे लाभ, अनुदान,
+  पात्रता, अर्जाची तारीख आणि निवड प्रक्रिया अधिकृत शासन
+  निर्णयानुसार तपासा. OTP, आधार किंवा बँकेची गोपनीय माहिती
+  अनधिकृत व्यक्तींना देऊ नका.
 </div>
 
 </main>
 
 <footer>
-<p><b>🌱 Shetmitra – शेतकरी मित्र</b></p>
-<p>शेतकरी आणि ग्रामीण नागरिकांसाठी माहिती केंद्र</p>
-<p>© 2026 Shetmitra.in</p>
+  <div class="wrap foot">
+    <div>
+      <strong>🌱 शेतकरी मित्र</strong>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <small>© <span id="year"></span> Shetmitra. All rights reserved.</small>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+  </div>
 </footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.getElementById("mainNav");
+
+menuButton.addEventListener("click", function(){
+  const isOpen = mainNav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.innerHTML = isOpen ? "✕ बंद करा" : "☰ मेनू";
+});
+
+mainNav.querySelectorAll("a").forEach(function(link){
+  link.addEventListener("click", function(){
+    mainNav.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.innerHTML = "☰ मेनू";
+  });
+});
+</script>
 
 </body>
 </html>
