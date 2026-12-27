@@ -286,28 +286,56 @@ tr:nth-child(even) {
     font-size: 19px;
   }
 }
+
+/* Homepage-consistent shared header and footer */
+.site-header{background:#14532d;color:#fff;box-shadow:0 3px 14px #123d2220;position:relative}
+.wrap{width:min(1120px,92%);margin:auto}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small{font-size:12px;font-weight:500;color:#e5f4e8}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.menu-toggle{display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+.nav{display:flex;align-items:center;gap:8px}
+.nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 10px;border-radius:8px}
+.nav a:hover,.nav a:focus{background:#ffffff20}
+footer{background:#103d23;color:#fff;margin-top:30px;padding:24px 0}
+.foot{display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.foot strong{font-size:17px}
+.foot p{margin:6px 0;color:#e5f4e8;font-size:13px}
+.foot small{font-size:12px;color:#d6e8da}
+.footlinks{display:flex;flex-wrap:wrap;gap:8px 16px}
+.footlinks a{color:#fff;text-decoration:none;font-size:13px}
+.footlinks a:hover{text-decoration:underline}
+@media(max-width:800px){
+ .top{min-height:68px}
+ .menu-toggle{display:inline-flex;align-items:center;gap:7px}
+ .nav{display:none;position:absolute;z-index:30;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}
+ .nav.open{display:flex}
+ .nav a{padding:11px 12px;font-size:14px}
+ .foot{display:block}
+ .footlinks{margin-top:14px}
+}
+
 </style>
 </head>
 
 <body>
 
 <header class="site-header">
-  <div class="site-brand">
-    <a href="index.html">
-      <span class="brand-icon">🌱</span>
-      <span class="brand-name">शेतकरी मित्र</span>
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
     </a>
-    <p>शेतकऱ्यांसाठी उपयुक्त माहिती केंद्र</p>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
   </div>
 </header>
-
-<nav class="site-nav">
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">सरकारी योजना</a>
-  <a href="index.html#guide">शेती मार्गदर्शन</a>
-  <a href="index.html#links">महत्त्वाच्या लिंक</a>
-  <a href="about.html">आमच्याबद्दल</a>
-</nav>
 
 <main class="container">
 
@@ -761,29 +789,49 @@ tr:nth-child(even) {
 </div>
 
 <p>
-शेतीतील इतर मार्गदर्शनासाठी <a href="index.html#guide">शेती मार्गदर्शन विभाग</a> पाहू शकता.
-</p>
-<p>
 शेतातील पाण्याचे योग्य नियोजन केल्यास उपलब्ध पाण्याचा कार्यक्षम वापर करता येतो. त्यामुळे प्रत्येक शेतकऱ्याने पिकांची गरज, जमिनीची क्षमता आणि पाण्याची उपलब्धता लक्षात घेऊन सिंचन पद्धत निवडणे महत्त्वाचे आहे.
 </p>
 </section>
 
 </main>
 
-<footer class="site-footer">
-  <h3>🌱 शेतकरी मित्र | Shetmitra</h3>
-  <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
-
-  <div class="footer-links">
-    <a href="index.html">मुख्यपृष्ठ</a>
-    <a href="about.html">आमच्याबद्दल</a>
-    <a href="contact.html">संपर्क</a>
-    <a href="privacy.html">गोपनीयता धोरण</a>
-    <a href="disclaimer.html">Disclaimer</a>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong>🌱 शेतकरी मित्र</strong>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <small>© <span id="year"></span> Shetkari Mitra. All rights reserved.</small>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
   </div>
-
-  <p class="copyright">© 2026 Shetmitra. All Rights Reserved.</p>
 </footer>
+
+
+<script>
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.getElementById("mainNav");
+if (menuButton && mainNav) {
+  menuButton.addEventListener("click", function () {
+    const isOpen = mainNav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.textContent = isOpen ? "✕ बंद करा" : "☰ मेनू";
+  });
+  mainNav.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+      mainNav.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.textContent = "☰ मेनू";
+    });
+  });
+}
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
