@@ -195,22 +195,142 @@ footer a {
     padding:7px;
   }
 }
+
+/* Shared Shetmitra header and footer */
+.site-header {
+  background:linear-gradient(120deg, #14532d, #237b42);
+  color:#fff;
+  padding:12px 15px;
+  text-align:left;
+}
+.header-inner {
+  max-width:1100px;
+  margin:0 auto;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.brand {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  color:#fff;
+  text-decoration:none;
+}
+.brand-icon { font-size:28px; }
+.brand-text { display:flex; flex-direction:column; line-height:1.3; }
+.brand-text strong { color:#fff; font-size:21px; }
+.brand-text small { color:#e8f5eb; font-size:12px; }
+.menu-toggle {
+  display:none;
+  border:1px solid rgba(255,255,255,.55);
+  border-radius:7px;
+  padding:7px 10px;
+  background:transparent;
+  color:#fff;
+  font-size:14px;
+  cursor:pointer;
+}
+.main-nav {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:5px;
+  background:transparent;
+  padding:0;
+}
+.main-nav a {
+  color:#fff;
+  text-decoration:none;
+  margin:0;
+  padding:8px 10px;
+  border-radius:6px;
+  font-size:14px;
+  font-weight:600;
+}
+.main-nav a:hover, .main-nav a:focus { background:rgba(255,255,255,.15); }
+.site-footer {
+  background:linear-gradient(120deg, #14532d, #237b42);
+  color:#fff;
+  text-align:center;
+  padding:22px 14px;
+  margin-top:28px;
+}
+.footer-inner { max-width:950px; margin:0 auto; }
+.footer-brand { color:#fff; font-weight:700; text-decoration:none; font-size:18px; }
+.site-footer p { color:#e8f5eb; margin:6px 0 12px; }
+.footer-links { display:flex; justify-content:center; flex-wrap:wrap; gap:8px 18px; margin:12px 0; }
+.footer-links a { color:#fff; text-decoration:none; margin:0; }
+.footer-links a:hover { text-decoration:underline; }
+.site-footer small { color:#e8f5eb; }
+.table-wrap { width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch; }
+table { min-width:560px; }
+@media(max-width:760px) {
+  .site-header { padding:11px 12px; }
+  .header-inner { gap:9px; }
+  .brand-text strong { font-size:19px; }
+  .menu-toggle { display:block; margin-left:auto; }
+  .main-nav {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    gap:2px;
+    padding:7px 0 2px;
+  }
+  .main-nav.is-open { display:flex; }
+  .main-nav a { padding:10px 9px; }
+  .container { padding:12px; }
+  .card { padding:13px; }
+  .footer-links { gap:10px 14px; }
+}
+
 </style>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "कीड आणि रोग व्यवस्थापन",
+  "description": "पिकांवरील कीड व रोगांची प्राथमिक लक्षणे, एकात्मिक कीड व्यवस्थापन, पीक निरीक्षण आणि सुरक्षित फवारणीबाबत मराठी मार्गदर्शन.",
+  "inLanguage": "mr-IN",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://shetmitra.in/kid-rog-vyavasthapan.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "शेतकरी मित्र"
+  }
+}
+</script>
+
 </head>
 
 <body>
 
-<header>
-  <h1>शेतकरी मित्र</h1>
-  <p>शेतकऱ्यांसाठी माहिती आणि मार्गदर्शन केंद्र</p>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="brand-icon">🌱</span>
+      <span class="brand-text">
+        <strong>शेतकरी मित्र</strong>
+        <small>शेतकऱ्यांसाठी माहिती केंद्र</small>
+      </span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="मेनू उघडा" aria-expanded="false" aria-controls="main-navigation">☰ मेनू</button>
+    <nav class="main-nav" id="main-navigation">
+      <a href="index.html">मुख्यपृष्ठ</a>
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
-
-<nav>
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">शासकीय योजना</a>
-  <a href="index.html#guide">शेती मार्गदर्शन</a>
-  <a href="about.html">आमच्याबद्दल</a>
-</nav>
 
 <main class="container">
 
@@ -267,7 +387,7 @@ footer a {
 शेतामध्ये नियमित निरीक्षण केल्यास सुरुवातीच्या अवस्थेत समस्या ओळखणे शक्य होते.
 </p>
 
-<table>
+<div class="table-wrap"><table>
 <tr>
 <th>लक्षण</th>
 <th>संभाव्य कारण</th>
@@ -298,7 +418,7 @@ footer a {
 <td>विषाणूजन्य रोग किंवा रसशोषक कीड</td>
 <td>पानांचा आकार आणि कीटकांची उपस्थिती</td>
 </tr>
-</table>
+</table></div>
 
 <p>
 ही लक्षणे प्राथमिक निरीक्षणासाठी आहेत. एकाच लक्षणामागे वेगवेगळी कारणे असू शकतात. त्यामुळे खात्रीशीर निदान आवश्यक आहे.
@@ -434,7 +554,7 @@ footer a {
 <section class="card">
 <h3>9. पीक अवस्थेनुसार संरक्षणाचे नियोजन</h3>
 
-<table>
+<div class="table-wrap"><table>
 <tr>
 <th>पीक अवस्था</th>
 <th>महत्त्वाची काळजी</th>
@@ -463,7 +583,7 @@ footer a {
 <td>काढणीपूर्व अवस्था</td>
 <td>औषधांचा प्रतीक्षा कालावधी आणि काढणीची योग्य वेळ पाळणे.</td>
 </tr>
-</table>
+</table></div>
 </section>
 
 <section class="card">
@@ -489,7 +609,7 @@ footer a {
 </section>
 
 <section class="card">
-<h3>15. वारंवार विचारले जाणारे प्रश्न (FAQ)</h3>
+<h3>11. वारंवार विचारले जाणारे प्रश्न (FAQ)</h3>
 
 <h3>1. पिकावर कीड दिसल्यास सर्वप्रथम काय करावे?</h3>
 <p>
@@ -518,7 +638,7 @@ footer a {
 </section>
 
 <section class="card">
-<h3>16. अधिकृत माहिती आणि मार्गदर्शन</h3>
+<h3>12. अधिकृत माहिती आणि मार्गदर्शन</h3>
 
 <p>शेतीतील कीड आणि रोग व्यवस्थापनासाठी अधिकृत कृषी संस्था आणि विभागांची माहिती उपयोगी ठरू शकते.</p>
 
@@ -537,13 +657,39 @@ footer a {
 
 </main>
 
-<footer>
-  <p>© 2026 शेतकरी मित्र | शेतकऱ्यांसाठी माहिती आणि मार्गदर्शन</p>
-  <a href="about.html">आमच्याबद्दल</a> |
-  <a href="contact.html">संपर्क</a> |
-  <a href="privacy.html">गोपनीयता धोरण</a> |
-  <a href="disclaimer.html">अस्वीकरण</a>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <a class="footer-brand" href="index.html">🌱 शेतकरी मित्र</a>
+    <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+    <nav class="footer-links" aria-label="फूटर लिंक">
+      <a href="about.html">आमच्याबद्दल</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </nav>
+    <small>© 2026 Shetkari Mitra. All rights reserved.</small>
+  </div>
 </footer>
+
+<script>
+(function () {
+  const toggle = document.querySelector(".menu-toggle");
+  const nav = document.querySelector(".main-nav");
+  if (!toggle || !nav) return;
+  toggle.addEventListener("click", function () {
+    const isOpen = nav.classList.toggle("is-open");
+    toggle.setAttribute("aria-expanded", String(isOpen));
+    toggle.setAttribute("aria-label", isOpen ? "मेनू बंद करा" : "मेनू उघडा");
+  });
+  nav.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.setAttribute("aria-label", "मेनू उघडा");
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
