@@ -196,7 +196,6 @@ aria-label="कृषी योजना शोधा">
 
 </div>
 
-<p class="noresult" id="noResult">माफ करा, या नावाची योजना सापडली नाही.</p>
 </section>
 
 <section id="guide">
@@ -326,7 +325,6 @@ mainNav.querySelectorAll("a").forEach(function(link){
 
 const searchInput = document.getElementById("schemeSearch");
 const cards = document.querySelectorAll("#schemeCards .card");
-const noResult = document.getElementById("noResult");
 searchInput.addEventListener("input", function(){
   const query = this.value.trim().toLocaleLowerCase("mr");
   let visibleCount = 0;
@@ -335,7 +333,6 @@ searchInput.addEventListener("input", function(){
     card.style.display = match ? "" : "none";
     if(match) visibleCount++;
   });
-  noResult.style.display = (query.length > 0 && visibleCount === 0) ? "block" : "none";
 });
 </script>
 </body>
