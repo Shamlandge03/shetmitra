@@ -12,6 +12,8 @@
 <meta name="keywords" content="राष्ट्रीय अन्न सुरक्षा अभियान, NFSM योजना, NFSNM, अन्नधान्य योजना, शेतकरी योजना महाराष्ट्र, कृषी योजना, MahaDBT कृषी योजना">
 
 <meta name="robots" content="index, follow">
+<meta name="author" content="शेतकरी मित्र">
+<meta name="theme-color" content="#14532d">
 <link rel="canonical" href="https://shetmitra.in/rashtriya-anna-suraksha-abhiyan.html">
 
 <meta property="og:title" content="राष्ट्रीय अन्न सुरक्षा अभियान | शेतकरी मित्र">
@@ -250,12 +252,13 @@ th{
   }
 
   .site-nav{
-    gap:2px;
+    gap:3px;
+    padding:9px 6px;
   }
 
   .site-nav a{
     font-size:12px;
-    padding:6px 7px;
+    padding:6px 8px;
   }
 
   .container{
@@ -279,28 +282,63 @@ th{
     font-size:14px;
   }
 }
+
+/* Homepage प्रमाणे समान Header, navigation आणि Footer */
+:root{--green:#14532d;--green2:#237b42;--border:#dce8df}
+.site-header{background:var(--green);color:#fff;padding:0;text-align:left;box-shadow:0 3px 14px #123d2220;position:relative}
+.wrap{width:min(1120px,92%);margin:auto}
+.top{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small{font-size:11px;font-weight:500;color:#e2f2e5}
+.logo{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.nav{display:flex;align-items:center;gap:5px}
+.nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 9px;border-radius:8px}
+.nav a:hover,.nav a:focus{background:#ffffff20}
+.menu-toggle{display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+footer{background:#103d23;color:#e4f2e7;padding:22px 0;font-size:13px;margin-top:30px}
+footer a{color:#fff}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.footlinks{display:flex;gap:12px;flex-wrap:wrap}
+.footlinks a{text-decoration:none}
+.footlinks a:hover{text-decoration:underline}
+@media(max-width:800px){.top{min-height:68px}.menu-toggle{display:inline-flex;align-items:center;gap:7px}.nav{display:none;position:absolute;z-index:20;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}.nav.open{display:flex}.nav a{padding:11px 12px;font-size:14px}}
+@media(max-width:600px){.wrap{width:92%}.foot{display:block}.footlinks{margin-top:12px;gap:10px 14px}.container{margin:14px auto;padding:0 10px}.page-card{padding:15px}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "राष्ट्रीय अन्न सुरक्षा व पोषण अभियान (NFSNM)",
+  "description": "NFSNM अभियानाची उद्दिष्टे, घटक, संभाव्य लाभ, पात्रता, अर्ज प्रक्रिया आणि अधिकृत संदर्भ.",
+  "inLanguage": "mr-IN",
+  "mainEntityOfPage": "https://shetmitra.in/rashtriya-anna-suraksha-abhiyan.html",
+  "publisher": {
+    "@type": "Organization",
+    "name": "शेतकरी मित्र",
+    "url": "https://shetmitra.in/"
+  }
+}
+</script>
 </head>
 
 <body>
 
 <header class="site-header">
-  <div class="site-brand">
-    <a href="index.html">
-      <span class="brand-icon">🌱</span>
-      <span class="brand-name">शेतकरी मित्र</span>
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
     </a>
-    <p>शेतकऱ्यांसाठी उपयुक्त माहिती केंद्र</p>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html">मुख्यपृष्ठ</a>
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
   </div>
 </header>
-
-<nav class="site-nav">
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="index.html#yojana">सरकारी योजना</a>
-  <a href="index.html#guide">शेती मार्गदर्शन</a>
-  <a href="index.html#links">महत्त्वाच्या लिंक</a>
-  <a href="about.html">आमच्याबद्दल</a>
-</nav>
 
 <main class="container">
 <article class="page-card">
@@ -328,7 +366,7 @@ th{
 </p>
 
 <p>
-या अभियानाच्या माध्यमातून शेतकऱ्यांना सुधारित बियाणे, एकात्मिक अन्नद्रव्य व्यवस्थापन, पीक संरक्षण, कृषी यंत्रसामग्री आणि प्रात्यक्षिकांसारख्या विविध घटकांचा लाभ देण्याची तरतूद असू शकते.
+या अभियानात राज्यांमार्फत सुधारित पीक पद्धतींची प्रात्यक्षिके, पीक उत्पादन व संरक्षण तंत्रज्ञान, नव्याने विकसित वाणांचे प्रमाणित बियाणे उत्पादन व वितरण, एकात्मिक अन्नद्रव्य व कीड व्यवस्थापन, शेतकरी प्रशिक्षण, कृषी यंत्रे आणि काही संसाधन-संवर्धन साधनांसाठी घटकांचा समावेश असू शकतो. प्रत्यक्ष मदत राज्याच्या मंजूर कार्यक्रमावर अवलंबून असते.
 </p>
 
 <p>
@@ -351,7 +389,7 @@ th{
 <h2>3. कोणत्या पिकांसाठी अभियान राबवले जाते?</h2>
 
 <p>
-या अभियानांतर्गत विविध पिकांच्या उत्पादनवाढीसाठी घटक राबवले जातात. महाराष्ट्रात उपलब्ध घटक आणि चालू वर्षाच्या शासन निर्णयानुसार पिकांचा समावेश बदलू शकतो.
+NFSNM अंतर्गत तांदूळ, गहू, कडधान्ये, भरड व पोषक तृणधान्ये, काही व्यावसायिक पिके आणि बियाणे क्षेत्राशी संबंधित घटक राबवले जातात. केंद्र शासनाच्या माहितीनुसार घटकांमध्ये NFSNM-Rice, Wheat, Pulses, Coarse Cereals, Nutri-Cereals, Commercial Crops आणि Seed Components यांचा समावेश आहे. महाराष्ट्रात प्रत्यक्ष उपलब्ध पीक, जिल्हा आणि मदतीचा प्रकार चालू वर्षाच्या मंजूर आराखड्यानुसार तपासावा.
 </p>
 
 <div class="table-wrap">
@@ -365,36 +403,36 @@ th{
 </thead>
 <tbody>
 <tr>
-<td>अन्नधान्य</td>
-<td>तांदूळ, गहू</td>
-<td>उत्पादन आणि उत्पादकता वाढवणे</td>
+<td>तांदूळ आणि गहू</td>
+<td>भात, गहू</td>
+<td>उत्पादन व उत्पादकता वाढवणे</td>
 </tr>
 <tr>
-<td>भरडधान्य</td>
-<td>ज्वारी, बाजरी, मका</td>
-<td>सुधारित वाणांचा वापर वाढवणे</td>
-</tr>
-<tr>
-<td>कडधान्य</td>
-<td>तूर, हरभरा, मूग, उडीद</td>
+<td>कडधान्ये</td>
+<td>तूर, हरभरा, मूग, उडीद इत्यादी</td>
 <td>कडधान्य उत्पादन वाढवणे</td>
 </tr>
 <tr>
-<td>तेलबिया</td>
-<td>सोयाबीन, सूर्यफूल, भुईमूग</td>
-<td>तेलबिया उत्पादनाला प्रोत्साहन</td>
+<td>भरड / पोषक तृणधान्ये</td>
+<td>ज्वारी, बाजरी, मका, बार्ली इत्यादी</td>
+<td>सुधारित तंत्रज्ञान व उत्पादकतेला प्रोत्साहन</td>
 </tr>
 <tr>
-<td>इतर अधिसूचित पिके</td>
-<td>ऊस, कापूस इत्यादी</td>
-<td>राज्याच्या घटकांनुसार सुधारणा</td>
+<td>व्यावसायिक पिके</td>
+<td>कापूस, ताग, ऊस</td>
+<td>अधिसूचित घटकांनुसार उत्पादनवाढ</td>
+</tr>
+<tr>
+<td>बियाणे घटक</td>
+<td>प्रमाणित व सुधारित वाणांचे बियाणे</td>
+<td>बियाणे उत्पादन व उपलब्धता सुधारणे</td>
 </tr>
 </tbody>
 </table>
 </div>
 
 <p>
-वरील पिकांची यादी माहितीच्या उद्देशाने दिली आहे. प्रत्येक पिकासाठी लाभ मिळेलच असे नाही. संबंधित जिल्ह्यात आणि चालू हंगामात कोणते घटक उपलब्ध आहेत, हे तपासणे आवश्यक आहे.
+वरील उदाहरणे अभियानाच्या व्यापक घटकांची ओळख करून देण्यासाठी आहेत. प्रत्येक जिल्ह्यात प्रत्येक पिकासाठी मदत उपलब्ध असेलच असे नाही. तेलबिया हे NFSNM चे स्वतंत्र घटक म्हणून गृहीत धरू नयेत; त्यासाठी संबंधित स्वतंत्र राष्ट्रीय / राज्य योजना तपासावी.
 </p>
 
 <h2>4. अभियानांतर्गत कोणते लाभ मिळू शकतात?</h2>
@@ -447,7 +485,7 @@ th{
 <h2>6. योजनेसाठी कोण पात्र असू शकते?</h2>
 
 <p>
-या अभियानातील विविध घटकांसाठी पात्रतेचे निकष वेगवेगळे असू शकतात. सर्व घटकांसाठी एकच पात्रता लागू असेल असे नाही.
+NFSNM हा राज्यांमार्फत राबवला जाणारा अभियानाधारित कार्यक्रम आहे. त्यामुळे सर्व शेतकऱ्यांसाठी एकच खुली ऑनलाइन अर्ज योजना किंवा समान पात्रता असेलच असे नाही. जिल्हा, पीक, घटक, निवड पद्धत आणि चालू वर्षाच्या मंजूर कार्यक्रमानुसार लाभार्थी ठरू शकतात.
 </p>
 
 <ul>
@@ -504,6 +542,10 @@ th{
 </p>
 </div>
 
+<div class="info-box">
+<p><strong>अर्ज प्रक्रियेबाबत महत्त्वाचे:</strong> NFSNM साठी प्रत्येक घटकाचा अर्ज MahaDBT वर उपलब्ध असेलच असे नाही. काही उपक्रम कृषी विभाग, जिल्हा कृषी कार्यालय, कृषी विज्ञान केंद्र किंवा निवडलेल्या प्रात्यक्षिक / प्रशिक्षण कार्यक्रमांमार्फत राबवले जाऊ शकतात. पोर्टलवर घटक दिसत नसल्यास तालुका कृषी अधिकारी किंवा जिल्हा अधीक्षक कृषी अधिकारी कार्यालयाकडून चालू वर्षातील अंमलबजावणीची माहिती घ्यावी.</p>
+</div>
+
 <h2>9. अनुदान किती मिळते?</h2>
 
 <p>
@@ -554,7 +596,7 @@ th{
 
 <div class="faq">
 <h3>प्रश्न 3: या अभियानांतर्गत कोणत्या पिकांसाठी लाभ मिळू शकतो?</h3>
-<p>अन्नधान्य, कडधान्य, भरडधान्य, तेलबिया आणि राज्यात अधिसूचित असलेल्या इतर पिकांसाठी विविध घटक उपलब्ध असू शकतात. प्रत्यक्ष उपलब्धता चालू शासन नियमांनुसार तपासावी.</p>
+<p>तांदूळ, गहू, कडधान्ये, भरड / पोषक तृणधान्ये, काही व्यावसायिक पिके आणि बियाणे घटकांचा समावेश असू शकतो. प्रत्यक्ष उपलब्धता राज्याच्या चालू मंजूर कार्यक्रमानुसार तपासावी.</p>
 </div>
 
 <div class="faq">
@@ -580,27 +622,45 @@ th{
 <div class="note">
 <h3>⚠️ महत्त्वाची सूचना</h3>
 <p>
-राष्ट्रीय अन्न सुरक्षा अभियान (NFSM/NFSNM) अंतर्गत मिळणारे लाभ, अनुदानाची रक्कम, पात्रता, आवश्यक कागदपत्रे आणि अर्ज प्रक्रिया हे शासनाच्या चालू नियमांनुसार व जिल्हानिहाय बदलू शकतात. त्यामुळे अर्ज करण्यापूर्वी MahaDBT पोर्टलवरील अद्ययावत माहिती तपासावी. संबंधित घटकासाठी पूर्वसंमती आवश्यक असल्यास मंजुरी मिळण्यापूर्वी साहित्य किंवा उपकरणे खरेदी करू नयेत. अर्जाची पावती आणि अर्ज क्रमांक जतन करून ठेवावा. आधार, OTP आणि बँक खात्याची गोपनीय माहिती अनधिकृत व्यक्तींना देऊ नये. ही माहिती सामान्य मार्गदर्शनासाठी असून अंतिम नियमांसाठी अधिकृत शासन सूचना ग्राह्य धराव्यात.
+राष्ट्रीय अन्न सुरक्षा व पोषण अभियान (NFSNM) अंतर्गत मिळणारे लाभ, अनुदानाची रक्कम, पात्रता, आवश्यक कागदपत्रे आणि अंमलबजावणीची पद्धत शासनाच्या चालू नियमांनुसार व जिल्हानिहाय बदलू शकते. त्यामुळे अर्ज करण्यापूर्वी MahaDBT पोर्टलवरील अद्ययावत माहिती तपासावी. संबंधित घटकासाठी पूर्वसंमती आवश्यक असल्यास मंजुरी मिळण्यापूर्वी साहित्य किंवा उपकरणे खरेदी करू नयेत. अर्जाची पावती आणि अर्ज क्रमांक जतन करून ठेवावा. आधार, OTP आणि बँक खात्याची गोपनीय माहिती अनधिकृत व्यक्तींना देऊ नये. ही माहिती सामान्य मार्गदर्शनासाठी असून अंतिम नियमांसाठी अधिकृत शासन सूचना ग्राह्य धराव्यात.
 </p>
 </div>
 
 </article>
 </main>
 
-<footer class="site-footer">
-  <h3>🌱 शेतकरी मित्र | Shetmitra</h3>
-  <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
-
-  <div class="footer-links">
-    <a href="index.html">मुख्यपृष्ठ</a>
-    <a href="about.html">आमच्याबद्दल</a>
-    <a href="contact.html">संपर्क</a>
-    <a href="privacy.html">गोपनीयता धोरण</a>
-    <a href="disclaimer.html">Disclaimer</a>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong>🌱 शेतकरी मित्र</strong>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <small>© <span id="year"></span> Shetkari Mitra. All rights reserved.</small>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
   </div>
-
-  <p class="copyright">© 2026 Shetmitra. All Rights Reserved.</p>
 </footer>
 
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.getElementById("mainNav");
+menuButton.addEventListener("click", function () {
+  const isOpen = mainNav.classList.toggle("open");
+  menuButton.setAttribute("aria-expanded", String(isOpen));
+  menuButton.textContent = isOpen ? "✕ बंद करा" : "☰ मेनू";
+});
+mainNav.querySelectorAll("a").forEach(function(link){
+  link.addEventListener("click", function(){
+    mainNav.classList.remove("open");
+    menuButton.setAttribute("aria-expanded", "false");
+    menuButton.textContent = "☰ मेनू";
+  });
+});
+</script>
 </body>
 </html>
