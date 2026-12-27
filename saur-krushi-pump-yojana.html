@@ -34,37 +34,23 @@ body {
   line-height: 1.8;
 }
 
-header {
-  background: #14532d;
-  color: white;
-  padding: 20px 15px;
-  text-align: center;
+header.site-header {
+  background:#14532d;
+  color:#fff;
+  box-shadow:0 3px 14px #123d2220;
+  position:relative;
+  padding:0;
+  text-align:left;
 }
-
-header h1 {
-  font-size: 25px;
-  margin-bottom: 4px;
-}
-
-header p {
-  font-size: 14px;
-  color: #e5f5e8;
-}
-
-nav {
-  background: #237b42;
-  padding: 10px;
-  text-align: center;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 5px 9px;
-  display: inline-block;
-  font-size: 14px;
-}
-
+.wrap {width:min(1120px,92%);margin:auto}
+.top {min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.brand {display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25}
+.brand small {font-size:12px;font-weight:500;color:#e5f4e8}
+.logo {display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:#ffffff20;font-size:25px}
+.menu-toggle {display:none;background:#ffffff18;color:#fff;border:1px solid #ffffff55;border-radius:9px;padding:8px 11px;font-size:14px;font-weight:700}
+.nav {display:flex;align-items:center;gap:8px;background:transparent;padding:0;text-align:left}
+.nav a {color:#fff;text-decoration:none;font-size:13px;font-weight:650;padding:8px 10px;border-radius:8px;margin:0;display:inline-block}
+.nav a:hover,.nav a:focus {background:#ffffff20}
 .container {
   max-width: 900px;
   margin: auto;
@@ -211,18 +197,29 @@ th {
 }
 
 footer {
-  background: #14532d;
-  color: white;
-  text-align: center;
-  padding: 22px 12px;
-  margin-top: 30px;
-  font-size: 14px;
+  background:#103d23;
+  color:#fff;
+  margin-top:30px;
+  padding:24px 0;
+  font-size:14px;
+  text-align:left;
 }
-
-footer a {
-  color: #d9f5df;
+.foot {display:flex;align-items:flex-start;justify-content:space-between;gap:20px}
+.foot strong {font-size:17px}
+.foot p {margin:6px 0;color:#e5f4e8;font-size:13px}
+.foot small {font-size:12px;color:#d6e8da}
+.footlinks {display:flex;flex-wrap:wrap;gap:8px 16px}
+.footlinks a {color:#fff;text-decoration:none;font-size:13px}
+.footlinks a:hover {text-decoration:underline}
+@media(max-width:800px) {
+  .top {min-height:68px}
+  .menu-toggle {display:inline-flex;align-items:center;gap:7px}
+  .nav {display:none;position:absolute;z-index:30;top:68px;left:4%;right:4%;padding:10px;background:#103d23;border:1px solid #ffffff35;border-radius:12px;box-shadow:0 8px 22px #0003;flex-direction:column;align-items:stretch;gap:2px}
+  .nav.open {display:flex}
+  .nav a {padding:11px 12px;font-size:14px}
+  .foot {display:block}
+  .footlinks {margin-top:14px}
 }
-
 @media(max-width:600px) {
   header h1 {
     font-size: 22px;
@@ -253,17 +250,21 @@ footer a {
 
 <body>
 
-<header>
-  <h1>शेतकरी मित्र</h1>
-  <p>शेतकऱ्यांसाठी उपयुक्त माहिती केंद्र</p>
+<header class="site-header">
+  <div class="wrap top">
+    <a class="brand" href="index.html" aria-label="शेतकरी मित्र मुख्यपृष्ठ">
+      <span class="logo" aria-hidden="true">🌱</span>
+      <span>शेतकरी मित्र<br><small>शेतकऱ्यांसाठी माहिती केंद्र</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav">☰ मेनू</button>
+    <nav class="nav" id="mainNav" aria-label="मुख्य मेनू">
+      <a href="index.html#yojana">सरकारी योजना</a>
+      <a href="index.html#guide">शेती मार्गदर्शन</a>
+      <a href="index.html#links">महत्त्वाच्या लिंक</a>
+      <a href="about.html">आमच्याबद्दल</a>
+    </nav>
+  </div>
 </header>
-
-<nav>
-  <a href="index.html">मुख्यपृष्ठ</a>
-  <a href="#mahiti">योजनेची माहिती</a>
-  <a href="#patrata">पात्रता</a>
-  <a href="#arj">अर्ज प्रक्रिया</a>
-</nav>
 
 <main class="container">
 
@@ -442,8 +443,10 @@ footer a {
 
 <p>
 अनुदान केंद्र आणि राज्य शासनाच्या सहभागातून दिले जाते.
-प्रत्यक्ष भरावयाची रक्कम पंपाचा प्रकार आणि अधिकृत पोर्टलवर
-दर्शविलेल्या दरानुसार तपासावी.
+वरील टक्केवारी ही या पानावरील उपलब्ध माहितीनुसार दिली आहे;
+अर्जाच्या वेळी लागू असलेला लाभार्थी हिस्सा, कर, पंपाचा प्रकार
+आणि अधिकृत पोर्टलवरील अंतिम रक्कम पुन्हा तपासावी.
+पोर्टलवर दर्शविलेली रक्कमच अंतिम समजावी.
 </p>
 </div>
 </section>
@@ -681,9 +684,11 @@ Shetmitra ही स्वतंत्र कृषी माहिती दे
 </p>
 
 <p>
-योजनेचे नियम, पात्रता, लाभार्थी हिस्सा, अर्जाची उपलब्धता
-आणि अनुदान यामध्ये शासन निर्णयानुसार बदल होऊ शकतो.
-अंतिम माहितीसाठी अधिकृत सरकारी पोर्टल तपासा.
+योजनेचे नियम, पात्रता, पंप क्षमता, लाभार्थी हिस्सा,
+अनुदान, अर्जाची उपलब्धता आणि कागदपत्रे शासनाच्या
+निर्णयानुसार किंवा पोर्टलवरील अद्ययावत सूचनेनुसार बदलू शकतात.
+या पानावरील माहिती मार्गदर्शनासाठी आहे; अर्ज करण्यापूर्वी
+महावितरणच्या अधिकृत पोर्टलवरील ताजे नियम तपासा.
 </p>
 
 <p>
@@ -694,15 +699,6 @@ Shetmitra ही स्वतंत्र कृषी माहिती दे
 </div>
 </section>
 
-<div class="card">
-<h3>शेतकरी मित्र – आपल्या शेतीची माहिती, आपल्या भाषेत!</h3>
-<p>
-शेतीविषयक योजना, अनुदान आणि सरकारी योजनांची
-माहिती मिळवण्यासाठी Shetmitra ला भेट देत राहा.
-</p>
-<a class="btn" href="index.html">मुख्यपृष्ठावर जा</a>
-</div>
-
 <p style="font-size:13px;color:#66766a;text-align:center;">
 माहिती स्रोत: महाराष्ट्र शासन ऊर्जा विभाग आणि महावितरण.
 <br>
@@ -712,16 +708,41 @@ Shetmitra ही स्वतंत्र कृषी माहिती दे
 </main>
 
 <footer>
-<p><strong>शेतकरी मित्र | Shetmitra</strong></p>
-<p>शेतकऱ्यांसाठी माहिती केंद्र</p>
-<p>
-<a href="about.html">आमच्याबद्दल</a> |
-<a href="contact.html">संपर्क</a> |
-<a href="privacy.html">Privacy Policy</a> |
-<a href="disclaimer.html">Disclaimer</a>
-</p>
-<p>© 2026 Shetmitra. All Rights Reserved.</p>
+  <div class="wrap foot">
+    <div>
+      <strong>🌱 शेतकरी मित्र</strong>
+      <p>शेतकऱ्यांसाठी माहिती, मार्गदर्शन आणि योजनांचा परिचय.</p>
+      <small>© <span id="year"></span> Shetkari Mitra. All rights reserved.</small>
+    </div>
+    <div class="footlinks">
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="disclaimer.html">Disclaimer</a>
+    </div>
+  </div>
 </footer>
+
+<script>
+const menuButton = document.querySelector(".menu-toggle");
+const mainNav = document.getElementById("mainNav");
+if (menuButton && mainNav) {
+  menuButton.addEventListener("click", function () {
+    const isOpen = mainNav.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+    menuButton.textContent = isOpen ? "✕ बंद करा" : "☰ मेनू";
+  });
+  mainNav.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+      mainNav.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.textContent = "☰ मेनू";
+    });
+  });
+}
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
+</script>
 
 </body>
 </html>
