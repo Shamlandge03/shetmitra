@@ -1,8 +1,65 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://shetmitra.in/</loc></url>
-<url><loc>https://shetmitra.in/about.html</loc></url>
-<url><loc>https://shetmitra.in/contact.html</loc></url>
-<url><loc>https://shetmitra.in/privacy.html</loc></url>
-<url><loc>https://shetmitra.in/disclaimer.html</loc></url>
+
+  <url>
+    <loc>https://shetmitra.in/</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/about.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/disclaimer.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/privacy.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/farmer-id.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/havaman-sheti.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/kid-rog-vyavasthapan.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/krushi-sinchai-yojana.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/krushi-yantrikikaran.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/mahadbt-krushi-anudan.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/mahavitaran-krushi-vidyut.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/mruda-arogya-patrika.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/namo-shetkari.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/pashudhan-yojana.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/pik-lagvad-margadarshan.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/pm-fasal-bima-yojana.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/pm-kisan.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/rashtriya-anna-suraksha-abhiyan.html</loc>
+  </url>
+  <url>
+    <loc>https://shetmitra.in/saur-krushi-pump-yojana.html</loc>
+  </url>
+
 </urlset>
